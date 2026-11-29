@@ -43,7 +43,13 @@ def get_data(url, params):
 
 def make_table(data, records_key):
     """Turn the JSON reply into a pandas table."""
-    records = data[records_key] if records_key else data
+    if not data:
+        return pd.DataFrame()
+
+    records = data.get(records_key) if records_key else data
+    if not records:
+        return pd.DataFrame()
+    #the "if not avoids a KeyError or TypeError if the API returns an unexpected payload or an empty list
     return pd.json_normalize(records, sep="_")      # nested {"a": {"b": 1}} becomes column a_b
 
 
@@ -53,6 +59,9 @@ def tidy_data(df):
     df["depth_km"] = df["geometry_coordinates"].apply(lambda coords: coords[2])#extracting the depth in km from geometry coordinates
     df["event_time"] = pd.to_datetime(df["event_time"], unit="ms").dt.strftime("%Y-%m-%d %H:%M:%S")#converting to date and time format
     df = df[KEEP]
+    
+    df = df.sort_values(by="target_zone", ascending=True, ignore_index=True)# Sorting alphabetically by target_zone (A-Z) and reset row numbering so that csv file looks neat
+    
     df = df.dropna(subset=MUST_HAVE)
     return df
 

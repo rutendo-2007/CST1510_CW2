@@ -63,7 +63,7 @@ def register_user(username, password, path=USERS_FILE):
     if user_exists(username, path):
         return False, "That username is already taken."
 
-    # Makes the DATA folder if it doesn't exist yet, otherwise writing would crash
+    # Makes the DATA folder if it doesn't exist yet, otherwise writing to a new file would crash
     path.parent.mkdir(exist_ok=True)
     # Add the new user at the end of the file as username,hash
     with open(path, "a") as file:
