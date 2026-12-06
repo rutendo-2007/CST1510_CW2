@@ -1,501 +1,501 @@
 target_zone,threat_mag,event_time,depth_km,threat_level
-"0 km NNE of Pāhala, Hawaii",2.92,2026-11-21 15:53:44,32.84,131
-"0 km S of Isola, Mississippi",3.4,2026-11-23 06:47:17,13.17,199
-"0 km SSW of La Colorada, Panama",4.5,2026-11-21 17:14:21,10.0,312
-"0 km WSW of Lea Hill, Washington",3.41,2026-11-21 07:13:12,56.78,489
-"1 km ENE of Amaroni, Italy",4.1,2026-11-21 21:58:53,41.397,259
-"1 km NW of Commerce, CA",3.94,2026-11-20 11:25:35,15.45,639
-"1 km SE of Lima, Montana",2.9,2026-11-23 07:56:18,10.0,130
-"1 km SW of Pāhala, Hawaii",2.87,2026-11-21 15:53:49,-0.189999997615814,127
-"10 km E of Cholame, CA",2.84,2026-11-21 00:38:35,3.10999989509583,124
-"10 km ENE of Ambon, Indonesia",4.5,2026-11-28 20:20:34,90.597,312
-"10 km NE of Talmage, CA",2.5,2026-11-26 22:06:08,6.88000011444092,96
-"10 km NNW of Pinnacles, CA",2.96,2026-11-20 06:52:33,6.07999992370605,144
-"10 km NW of Pinnacles, CA",2.67,2026-11-21 09:04:28,9.67000007629395,110
-"10 km NW of Pinnacles, CA",2.71,2026-11-20 08:36:04,3.07999992370605,114
-"10 km NW of Pinnacles, CA",3.06,2026-11-20 08:35:27,6.6399998664856,145
-"10 km NW of Pinnacles, CA",4.98,2026-11-20 06:49:16,6.44,1002
-"10 km NW of Pinnacles, CA",3.31,2026-11-20 06:12:10,6.42999982833862,180
-"10 km SSW of San Lucas, CA",3.24,2026-11-28 03:33:28,8.1899995803833,166
-"10 km WSW of Point MacKenzie, Alaska",4.0,2026-11-28 06:11:42,39.5,656
-"10 km WSW of Point MacKenzie, Alaska",2.9,2026-11-24 18:28:39,44.2,130
-"10 km WSW of Point MacKenzie, Alaska",4.2,2026-11-24 16:37:31,44.6,637
-"104 km NNE of Cruz Bay, U.S. Virgin Islands",3.26,2026-11-24 02:00:56,13.51,164
-"104 km SE of Akutan, Alaska",2.7,2026-11-24 06:04:15,24.1,112
-"104 km SE of King Cove, Alaska",2.7,2026-11-25 23:22:09,4.2,112
-"104 km SSE of San Agustín de Valle Fértil, Argentina",4.4,2026-11-29 00:27:25,118.019,298
-"104 km SSE of Sand Point, Alaska",2.7,2026-11-25 22:45:01,5.0,112
-"105 km NE of Lospalos, Timor Leste",6.8,2026-11-21 09:42:09,132.055,726
-"105 km S of Unalaska, Alaska",2.8,2026-11-25 18:55:28,30.4,121
-"105 km SE of Nikolski, Alaska",3.9,2026-11-25 17:20:39,9.93,234
-"107 km SSE of Auki, Solomon Islands",5.1,2026-11-27 00:07:00,74.064,400
-"109 km E of Bitung, Indonesia",4.7,2026-11-23 06:28:32,69.131,340
-"109 km E of Chignik, Alaska",2.6,2026-11-24 02:02:09,1.9,104
-"109 km NNE of Arctic Village, Alaska",3.2,2026-11-23 22:47:54,1.2,158
-"109 km NNE of Lospalos, Timor Leste",4.4,2026-11-20 16:41:13,143.686,298
-"11 km N of Many Farms, Arizona",2.6,2026-11-26 13:51:50,10.0,104
-"11 km NE of Pāhala, Hawaii",2.99,2026-11-29 02:55:32,29.2399997711182,138
-"11 km NW of Pinnacles, CA",2.89,2026-11-21 20:21:38,6.48999977111816,129
-"11 km WNW of Calipatria, CA",2.64,2026-11-21 21:46:31,3.33,107
-"11 km WSW of Dyersburg, Tennessee",3.09,2026-11-22 15:04:19,6.7,176
-"112 km ESE of Akutan, Alaska",3.0,2026-11-22 03:16:54,14.0,138
-"112 km NNE of Vieques, Puerto Rico",3.39,2026-11-26 00:50:01,10.09,177
-"112 km SSE of Tateyama, Japan",5.2,2026-11-21 10:09:05,10.0,416
-"113 km ESE of Pangai, Tonga",4.9,2026-11-20 22:34:39,10.0,369
-"113 km SSE of Ugashik, Alaska",2.6,2026-11-24 08:51:26,31.2,104
-"115 km N of Charlotte Amalie, U.S. Virgin Islands",3.37,2026-11-27 14:18:33,27.26,175
-"115 km W of Illapel, Chile",4.4,2026-11-20 23:37:33,10.0,298
-"116 km SW of Nikolski, Alaska",3.1,2026-11-25 12:42:12,1.9,148
-"117 km SSW of Nikolski, Alaska",3.7,2026-11-26 02:47:44,5.079,211
-"119 km S of Pýrgos, Greece",4.2,2026-11-29 06:49:25,35.884,271
-"119 km WNW of Nikolski, Alaska",3.0,2026-11-24 03:13:20,189.714,138
-"12 km NNW of Nikiski, Alaska",3.4,2026-11-20 08:48:06,75.7,178
-"12 km S of Changning, China",4.3,2026-11-24 18:47:26,10.0,284
-"12 km SSE of Volcano, Hawaii",2.66,2026-11-29 02:01:19,6.47,109
-"122 km SSW of Atka, Alaska",2.8,2026-11-25 20:30:44,14.3,121
-"126 km E of Chignik, Alaska",2.7,2026-11-24 02:48:25,54.2,112
-"128 km S of Unalaska, Alaska",4.1,2026-11-28 19:04:41,10.0,259
-"128 km SSE of Sand Point, Alaska",3.2,2026-11-20 07:53:31,26.2,158
-"128 km WSW of Adak, Alaska",2.5,2026-11-24 17:19:11,29.4,96
-"13 km E of Shamakhi, Azerbaijan",4.2,2026-11-26 16:24:15,10.0,271
-"13 km E of Susitna North, Alaska",2.8,2026-11-27 18:53:03,56.2,121
-"13 km E of Zangguy, China",4.2,2026-11-28 18:19:07,10.0,271
-"13 km NW of Port-Vila, Vanuatu",4.7,2026-11-25 18:59:29,51.54,341
-"13 km S of Arroyo, Puerto Rico",2.71,2026-11-25 07:41:05,14.93,113
-"13 km SSW of Guánica, Puerto Rico",3.31,2026-11-27 07:56:45,7.76,169
-"13 km SSW of Kapaau, Hawaii",2.55,2026-11-23 23:02:25,27.8,100
-"130 km NE of Bitung, Indonesia",4.7,2026-11-28 01:36:46,55.237,340
-"130 km SSW of Merizo Village, Guam",4.6,2026-11-23 21:25:33,35.0,326
-"130 km W of Adak, Alaska",2.5,2026-11-25 21:55:10,130.1,96
-"131 km WNW of Neiafu, Tonga",4.5,2026-11-27 12:48:16,271.603,312
-"132 km E of Neiafu, Tonga",4.6,2026-11-28 09:16:40,10.0,326
-"132 km NNW of Nikolski, Alaska",3.8,2026-11-26 23:52:59,13.4,222
-"132 km S of False Pass, Alaska",4.3,2026-11-25 13:16:08,36.868,284
-"133 km E of Chignik, Alaska",2.7,2026-11-24 19:29:12,5.0,112
-"135 km SE of Unalaska, Alaska",2.8,2026-11-24 04:38:34,7.2,121
-"14 km SSE of Kónitsa, Greece",4.2,2026-11-24 15:55:22,10.0,271
-"14 km SW of Newport Beach, CA",3.43,2026-11-23 11:57:48,13.1,358
-"149 km S of Cordova, Alaska",2.6,2026-11-21 16:53:25,21.9,104
-"15 km NNE of Carhuamayo, Peru",5.0,2026-11-22 05:51:58,108.134,390
-"15 km NW of Pinnacles, CA",2.51,2026-11-23 02:25:44,11.3500003814697,97
-"15 km SE of Soldotna, Alaska",2.7,2026-11-22 05:19:03,50.9,112
-"15 km SSE of Pearsall, Texas",3.0,2026-11-28 08:38:33,7.913,139
-"15 km SSW of Balangonan, Philippines",5.1,2026-11-20 13:09:04,73.392,402
-"15 km SW of Kobayashi, Japan",4.4,2026-11-24 16:41:01,136.304,298
-"15 km W of Nikiski, Alaska",3.3,2026-11-24 20:48:43,79.8,168
-"15 km WSW of Ollagüe, Chile",4.3,2026-11-21 17:41:02,124.788,284
-"151 km S of Cordova, Alaska",3.2,2026-11-22 07:21:25,38.2,158
-"153 km N of Likisá, Timor Leste",4.4,2026-11-24 03:12:24,514.284,298
-"153 km S of Cordova, Alaska",2.9,2026-11-22 09:18:17,35.9,129
-"154 km WSW of Banda Aceh, Indonesia",4.5,2026-11-28 08:30:38,33.891,312
-"155 km WNW of Tobelo, Indonesia",4.6,2026-11-27 04:17:10,42.538,326
-"158 km SE of Severo-Kuril’sk, Russia",4.6,2026-11-23 05:22:28,18.644,326
-"159 km ESE of Kokopo, Papua New Guinea",5.0,2026-11-23 04:18:19,98.944,385
-"159 km SSW of Akhiok, Alaska",2.8,2026-11-20 19:07:26,47.9,121
-"16 km S of Nixon, Texas",2.5,2026-11-24 09:35:14,6.1519,96
-"16 km S of Nixon, Texas",2.7,2026-11-24 09:09:45,6.7194,112
-"16 km SSW of Volcano, Hawaii",2.77,2026-11-20 11:12:31,30.18,118
-"164 km NW of Tobelo, Indonesia",4.5,2026-11-29 01:04:20,35.0,312
-"167 km N of Hicks Bay, New Zealand",4.8,2026-11-28 01:08:45,10.0,354
-"167 km SSW of Akhiok, Alaska",2.8,2026-11-28 05:24:12,73.3,121
-"168 km NNE of Yakutat, Alaska",2.8,2026-11-22 16:50:33,10.0,121
-"169 km N of Hicks Bay, New Zealand",5.2,2026-11-28 17:38:14,10.0,416
-"17 km E of Clam Gulch, Alaska",3.4,2026-11-24 08:57:07,58.3,178
-"17 km S of Nixon, Texas",3.1,2026-11-28 00:01:29,6.8255,148
-"17 km S of Nixon, Texas",3.0,2026-11-24 11:15:07,7.2983,138
-"17 km S of Nixon, Texas",2.7,2026-11-24 06:24:08,6.1589,112
-"17 km WNW of Hāwī, Hawaii",3.25,2026-11-28 05:57:06,31.39,165
-"170 km NW of Tobelo, Indonesia",5.4,2026-11-29 01:30:50,35.0,449
-"170 km WNW of Port-Olry, Vanuatu",4.9,2026-11-22 21:58:15,10.0,369
-"171 km NW of Tobelo, Indonesia",5.2,2026-11-28 21:03:26,33.526,416
-"171 km SSE of Atka, Alaska",3.3,2026-11-24 14:41:30,10.0,168
-"174 km NW of Tobelo, Indonesia",5.0,2026-11-28 21:12:46,35.716,385
-"175 km N of Hicks Bay, New Zealand",5.2,2026-11-25 06:34:08,25.327,416
-"176 km NNE of Yakutat, Alaska",2.7,2026-11-28 20:40:26,5.0,112
-"178 km ESE of Kimbe, Papua New Guinea",4.7,2026-11-25 04:30:32,10.0,340
-"18 km ENE of Tilden, Texas",2.9,2026-11-20 13:57:37,6.7691,129
-"18 km ESE of Güvercinlik, Turkey",4.7,2026-11-24 15:39:43,10.0,340
-"18 km ESE of La Romana, Dominican Republic",4.6,2026-11-21 15:00:13,104.0,328
-"18 km NNW of Camuy, Puerto Rico",2.78,2026-11-29 06:47:57,15.79,119
-"18 km S of Iztapa, Guatemala",4.2,2026-11-21 06:51:20,63.889,272
-"18 km S of Nixon, Texas",2.5,2026-11-25 11:17:30,7.7529,96
-"18 km SSW of Yonakuni, Japan",4.3,2026-11-25 10:18:45,46.912,284
-"181 km NE of Lospalos, Timor Leste",5.4,2026-11-23 07:36:21,119.267,449
-"182 km N of Hicks Bay, New Zealand",5.1,2026-11-29 02:27:59,10.0,400
-"182 km NW of Tobelo, Indonesia",4.9,2026-11-29 04:54:24,35.0,369
-"183 km N of Hicks Bay, New Zealand",5.2,2026-11-26 01:48:44,12.687,416
-"183 km SSE of Vilyuchinsk, Russia",4.8,2026-11-27 11:02:25,35.488,354
-"184 km N of Hicks Bay, New Zealand",5.0,2026-11-26 02:09:17,10.0,385
-"185 km SE of Attu Station, Alaska",3.6,2026-11-23 12:41:02,35.0,199
-"189 km N of Hicks Bay, New Zealand",5.5,2026-11-28 17:10:04,10.0,465
-"19 km ENE of Kuji, Japan",4.4,2026-11-28 22:46:41,55.482,298
-"19 km NNE of Willow, Alaska",3.3,2026-11-27 20:55:14,5.6,168
-"19 km NNW of Goldsmith, Texas",2.7,2026-11-26 22:25:30,2.0264,112
-"19 km S of Intipucá, El Salvador",4.2,2026-11-26 03:58:39,84.228,271
-"19 km S of Nixon, Texas",2.8,2026-11-24 20:48:49,5.8176,121
-"19 km S of Weston, Colorado",2.5,2026-11-26 14:35:26,5.0,96
-"19 km SSW of Pinehill, New Mexico",3.3,2026-11-27 23:01:33,5.0,168
-"190 km N of Hicks Bay, New Zealand",4.8,2026-11-25 21:32:33,10.0,354
-"191 km NW of Tobelo, Indonesia",5.1,2026-11-28 21:14:25,31.172,400
-"192 km SW of Bluff, New Zealand",4.2,2026-11-20 19:04:54,10.0,271
-"193 km SE of Perryville, Alaska",3.5,2026-11-26 09:24:21,0.9,188
-"193 km WSW of Adak, Alaska",4.0,2026-11-21 19:44:34,16.8,246
-"196 km WSW of Adak, Alaska",3.6,2026-11-22 03:54:13,16.3,199
-"2 km ENE of Carhuamayo, Peru",4.9,2026-11-21 05:12:04,107.242,374
-"2 km NNW of Cabatuan, Philippines",4.7,2026-11-24 23:29:55,35.846,343
-"2 km SSE of Lima, Montana",2.64,2026-11-23 11:47:20,9.06,107
-"2 km WNW of Pāhala, Hawaii",3.27,2026-11-24 02:37:01,30.83,165
-"20 km NNW of Midland, Texas",2.6,2026-11-23 12:32:02,8.8135,104
-"20 km S of Weston, Colorado",4.1,2026-11-25 07:40:44,5.0,276
-"20 km SE of Pinnacles, CA",2.78,2026-11-27 16:04:45,11.8500003814697,119
-"200 km S of Akhiok, Alaska",4.2,2026-11-21 13:26:03,5.0,271
-"202 km S of Akhiok, Alaska",3.0,2026-11-20 14:02:14,5.0,138
-"204 km E of Sola, Vanuatu",4.8,2026-11-28 23:31:36,10.0,354
-"204 km S of Taliwang, Indonesia",5.5,2026-11-26 09:08:40,15.139,465
-"207 km SE of Chiniak, Alaska",3.1,2026-11-28 02:59:07,10.0,148
-"209 km N of Metinaro, Timor Leste",4.4,2026-11-29 11:13:56,534.174,298
-"209 km SE of Kokopo, Papua New Guinea",5.0,2026-11-24 21:11:41,10.0,385
-"209 km SSE of Tobi Village, Palau",4.8,2026-11-23 11:24:31,10.0,354
-"21 km SSE of Solok, Indonesia",4.2,2026-11-21 19:52:26,147.806,271
-"21 km SSW of Silver Peak, Nevada",3.51,2026-11-27 22:27:55,4.0396,190
-"21 km SW of San Rafael del Yuma, Dominican Republic",3.76,2026-11-25 02:23:40,126.0,218
-"211 km WSW of Tual, Indonesia",4.3,2026-11-27 13:40:06,65.91,284
-"216 km NNW of Kuril’sk, Russia",4.2,2026-11-28 03:08:28,357.811,271
-"218 km ENE of Lospalos, Timor Leste",4.3,2026-11-23 05:15:43,116.42,284
-"22 km N of Hatillo, Puerto Rico",3.4,2026-11-24 04:15:12,81.06,178
-"22 km NNE of Susitna North, Alaska",2.8,2026-11-28 03:46:46,56.3,121
-"22 km NW of Susitna, Alaska",2.6,2026-11-25 09:15:10,62.1,104
-"22 km SSE of Somes Bar, CA",2.54,2026-11-28 18:07:45,35.3300018310547,99
-"22 km SSW of Nanwalek, Alaska",3.0,2026-11-26 03:22:48,54.8,138
-"221 km NE of Bitung, Indonesia",4.7,2026-11-23 00:08:00,50.25,340
-"222 km E of Levuka, Fiji",4.4,2026-11-26 01:23:45,584.486,298
-"224 km NE of Bitung, Indonesia",5.4,2026-11-22 07:54:40,43.705,449
-"225 km S of Taliwang, Indonesia",4.8,2026-11-26 09:00:41,10.0,354
-"226 km NW of Tobelo, Indonesia",4.7,2026-11-22 23:50:44,40.004,340
-"23 km N of Fishhook, Alaska",2.9,2026-11-27 22:55:46,15.1,129
-"23 km N of Ridgecrest, CA",2.9,2026-11-27 12:19:45,5.99,130
-"23 km NW of Fishhook, Alaska",2.6,2026-11-26 20:16:52,13.6,104
-"23 km W of Nanwalek, Alaska",2.7,2026-11-25 22:13:21,65.1,112
-"237 km NNE of Lospalos, Timor Leste",4.1,2026-11-21 15:56:07,339.404,259
-"238 km SW of Yanglong, China",5.9,2026-11-21 10:45:33,10.0,650
-"24 km ESE of Calingasta, Argentina",4.8,2026-11-20 02:57:18,113.86,356
-"24 km SSW of Boca de Yuma, Dominican Republic",3.58,2026-11-27 20:08:46,74.0,197
-"24 km WNW of Piti Village, Guam",5.0,2026-11-24 11:55:13,107.571,385
-"240 km SSW of Adak, Alaska",3.5,2026-11-24 23:52:18,5.0,188
-"240 km SW of Tual, Indonesia",4.4,2026-11-23 15:55:43,35.0,298
-"246 km ESE of Sarangani, Philippines",4.9,2026-11-22 07:06:58,5.573,369
-"25 km NE of Beluga, Alaska",2.8,2026-11-20 08:36:07,49.8,121
-"25 km SW of Ackerly, Texas",2.8,2026-11-23 19:14:47,7.0557,121
-"25 km WSW of Isangel, Vanuatu",4.7,2026-11-22 20:54:52,115.367,340
-"26 km NNW of Cuya, Chile",4.6,2026-11-28 02:55:35,78.805,326
-"26 km W of Petrolia, CA",2.83,2026-11-28 19:41:40,21.0599994659424,123
-"26 km WNW of Yachats, Oregon",2.73,2026-11-22 19:53:29,24.88,115
-"26 km WSW of Anchorage, Alaska",2.5,2026-11-24 12:22:59,52.0,96
-"26 km WSW of Qarah Ẕīā’ od Dīn, Iran",4.5,2026-11-21 21:25:54,10.0,312
-"265 km WNW of Houma, Tonga",5.2,2026-11-26 09:22:45,493.861,416
-"27 km NW of Ocotillo, CA",2.71,2026-11-26 12:16:31,9.92,114
-"27 km NW of Ocotillo, CA",2.82,2026-11-26 07:23:22,10.25,124
-"27 km NW of Ocotillo, CA",3.58,2026-11-26 07:20:41,10.63,288
-"27 km S of Denali National Park, Alaska",2.9,2026-11-23 17:56:22,0.2,129
-"27 km S of Surab, Pakistan",4.3,2026-11-24 02:16:25,10.0,284
-"27 km SW of Laupāhoehoe, Hawaii",2.54,2026-11-24 16:26:20,27.24,99
-"28 km NNE of Chenega, Alaska",4.1,2026-11-21 04:29:14,3.6,264
-"282 km ESE of Chiniak, Alaska",3.3,2026-11-28 11:10:50,10.0,168
-"283 km ESE of Attu Station, Alaska",4.3,2026-11-26 02:32:05,37.219,284
-"286 km NW of Houma, Tonga",4.2,2026-11-23 17:38:59,415.045,271
-"288 km WSW of Adak, Alaska",3.6,2026-11-21 16:17:19,25.1,199
-"3 km ENE of Nanawale Estates, Hawaii",2.51,2026-11-21 00:21:27,76.0500030517578,97
-"3 km S of Guadalupe Victoria, B.C., MX",2.5,2026-11-23 03:03:18,11.74,96
-"3 km SW of Ferndale, CA",2.83,2026-11-26 05:08:25,16.5200004577637,125
-"30 km SW of Finschhafen, Papua New Guinea",4.6,2026-11-23 10:39:26,56.968,326
-"30 km WNW of Jeffrey City, Wyoming",2.5,2026-11-28 10:53:26,5.0,96
-"30 km WSW of Denali Park, Alaska",2.8,2026-11-21 00:07:15,119.8,121
-"31 km SSE of Nelchina, Alaska",2.5,2026-11-28 18:34:44,14.4,96
-"31 km WSW of Petrolia, CA",2.64,2026-11-21 05:36:48,1.24000000953674,107
-"32 km E of Ouzinkie, Alaska",2.6,2026-11-25 04:13:31,4.0,104
-"32 km NE of Igiugig, Alaska",2.6,2026-11-22 16:11:00,0.5,104
-"32 km NE of Port-Olry, Vanuatu",5.1,2026-11-20 17:53:15,94.53,400
-"32 km SE of Malaga, New Mexico",2.9,2026-11-25 13:39:19,7.7789,129
-"32 km SSE of Hope, New Mexico",2.8,2026-11-22 05:41:09,8.687,121
-"32 km SW of Lake Minchumina, Alaska",2.5,2026-11-24 19:24:20,28.2,96
-"33 km ENE of Nelson Lagoon, Alaska",3.7,2026-11-23 20:56:29,188.6,211
-"33 km NNE of Stevens Village, Alaska",3.1,2026-11-24 10:29:48,11.5,148
-"33 km WSW of Nanwalek, Alaska",3.0,2026-11-27 17:50:13,64.5,138
-"33 km WSW of Pánormos, Greece",4.2,2026-11-22 23:42:49,14.644,271
-"34 km E of Denali National Park, Alaska",3.0,2026-11-29 14:44:51,5.0,138
-"34 km N of Dawson City, Canada",2.8,2026-11-21 06:09:36,9.241,121
-"34 km NW of Kuqa, China",4.2,2026-11-23 08:10:04,10.0,271
-"34 km SE of Malaga, New Mexico",2.7,2026-11-28 07:10:48,8.254,112
-"36 km SSE of Jurm, Afghanistan",4.4,2026-11-21 10:10:31,154.104,298
-"36 km WNW of Naha, Japan",5.0,2026-11-29 04:17:11,38.294,385
-"37 km ENE of Port Alsworth, Alaska",2.5,2026-11-29 15:41:25,201.4,96
-"38 km NE of Calama, Chile",4.7,2026-11-21 01:24:09,120.01,340
-"38 km SSE of Boca de Yuma, Dominican Republic",3.39,2026-11-24 20:41:24,91.28,177
-"39 km NW of Kuqa, China",4.9,2026-11-23 02:14:59,10.0,369
-"39 km SE of Denali National Park, Alaska",2.7,2026-11-20 15:11:52,5.0,112
-"39 km WSW of Chenega, Alaska",2.5,2026-11-26 14:24:19,0.0,96
-"4 km SSE of Hoback, Wyoming",3.9,2026-11-24 00:09:57,10.484,316
-"4 km W of Fuig, Puerto Rico",2.81,2026-11-24 00:38:43,11.79,121
-"40 km SE of Cantwell, Alaska",3.1,2026-11-26 22:21:44,73.3,148
-"40 km SSE of Koróni, Greece",4.6,2026-11-20 10:16:14,41.976,326
-"41 km ENE of Maneadero, B.C., MX",2.7,2026-11-21 00:10:03,11.46,112
-"41 km NW of San Antonio, Puerto Rico",2.82,2026-11-20 05:20:10,11.58,122
-"41 km SE of Petropavlovsk-Kamchatsky, Russia",4.4,2026-11-21 00:32:48,88.946,298
-"41 km W of Salamatof, Alaska",2.6,2026-11-24 03:48:01,87.6,104
-"42 km ESE of False Pass, Alaska",3.4,2026-11-25 09:48:41,85.155,178
-"42 km W of Nanwalek, Alaska",2.6,2026-11-24 18:08:37,75.6,104
-"42 km WNW of Nanwalek, Alaska",2.6,2026-11-20 04:37:19,77.9,104
-"44 km S of Calama, Chile",4.0,2026-11-21 16:04:39,101.751,246
-"44 km SSE of Nelchina, Alaska",2.5,2026-11-24 05:31:21,19.3,96
-"45 km S of Port Graham, Alaska",2.5,2026-11-29 02:15:07,35.8,96
-"46 km NNE of Pa‘auilo, Hawaii",2.51,2026-11-20 05:29:53,-0.44,98
-"46 km S of Tobelo, Indonesia",4.7,2026-11-28 11:07:21,161.068,340
-"47 km NW of Ninilchik, Alaska",3.5,2026-11-21 02:34:07,93.5,189
-"47 km W of Karluk, Alaska",3.0,2026-11-25 02:17:09,79.4,138
-"48 km NE of Chase, Alaska",2.7,2026-11-23 03:32:00,69.3,112
-"48 km NE of Christiansted, U.S. Virgin Islands",3.22,2026-11-21 08:53:33,8.89,160
-"48 km SSW of Adak, Alaska",3.7,2026-11-24 07:43:33,10.0,211
-"49 km ESE of Atka, Alaska",2.8,2026-11-22 02:58:26,3.9,121
-"49 km NW of Ninilchik, Alaska",2.6,2026-11-23 18:54:57,93.4,104
-"49 km NW of Toyah, Texas",3.0,2026-11-26 08:50:30,6.3562,139
-"49 km S of Hawaiian Ocean View, Hawaii",2.57,2026-11-25 00:49:33,34.43,102
-"49 km SW of Ovalle, Chile",4.6,2026-11-24 20:27:57,50.858,326
-"5 km NE of Imabetsu, Japan",4.3,2026-11-28 17:51:26,166.345,284
-"5 km NNW of Itháki, Greece",4.4,2026-11-25 18:07:59,49.971,298
-"5 km NW of Pinnacles, CA",2.68,2026-11-20 15:07:18,6.73000001907349,114
-"5 km NW of Pinnacles, CA",2.68,2026-11-20 07:21:11,5.09000015258789,111
-"5 km S of Guánica, Puerto Rico",2.57,2026-11-24 05:45:58,9.01,102
-"5 km SW of Lakeside, Montana",3.8,2026-11-29 05:10:10,22.001,268
-"5 km SW of Manhattan Beach, CA",2.99,2026-11-29 08:42:39,12.49,138
-"5 km SW of Manhattan Beach, CA",3.68,2026-11-28 18:01:36,10.1,439
-"5 km SW of Manhattan Beach, CA",5.01,2026-11-28 17:30:29,12.82,946
-"5 km W of Hermosa Beach, CA",2.96,2026-11-29 00:31:32,12.2,156
-"5 km WNW of Laconia, New Hampshire",2.5,2026-11-27 21:54:39,9.582,283
-"5 km WSW of Hermosa Beach, CA",3.95,2026-11-29 04:08:59,12.35,650
-"50 km N of Hatillo, Puerto Rico",3.12,2026-11-25 21:47:40,9.76,150
-"50 km NNW of Charlotte Amalie, U.S. Virgin Islands",2.87,2026-11-25 18:26:34,24.57,127
-"51 km ESE of Chignik, Alaska",2.5,2026-11-24 05:58:51,37.3,96
-"51 km N of San Juan, Puerto Rico",3.12,2026-11-25 05:56:10,26.02,150
-"51 km NE of Pedro Bay, Alaska",2.7,2026-11-27 23:59:10,167.1,112
-"51 km NW of Beluga, Alaska",2.5,2026-11-24 04:58:00,2.4,96
-"51 km S of Chiniak, Alaska",2.7,2026-11-24 21:25:18,11.0,112
-"51 km S of Denali National Park, Alaska",2.5,2026-11-25 11:31:51,5.0,96
-"51 km SW of Gorontalo, Indonesia",4.0,2026-11-27 23:41:53,316.637,246
-"51 km W of Nikolski, Alaska",2.5,2026-11-24 10:24:01,4.3,96
-"52 km ENE of Shaktoolik, Alaska",3.3,2026-11-23 11:50:13,13.0,168
-"52 km SE of Ürümqi, China",5.0,2026-11-22 09:08:27,10.0,385
-"52 km SSE of Port Graham, Alaska",2.8,2026-11-24 04:54:14,33.7,121
-"52 km SW of Tyrma, Russia",4.7,2026-11-23 10:39:20,14.86,340
-"52 km W of Happy Valley, Alaska",3.6,2026-11-22 15:25:21,101.2,199
-"52 km WNW of Ollagüe, Chile",4.2,2026-11-28 15:25:10,132.35,271
-"53 km E of Khorugh, Tajikistan",4.2,2026-11-28 23:01:40,199.577,271
-"53 km SSE of Kokhanok, Alaska",2.6,2026-11-23 12:42:06,134.5,104
-"53 km SSW of Watson Lake, Canada",5.1,2026-11-28 20:13:33,10.0,400
-"53 km W of Happy Valley, Alaska",3.0,2026-11-20 06:12:44,94.9,138
-"53 km W of Hawaiian Ocean View, Hawaii",2.6,2026-11-27 16:36:20,45.74,104
-"54 km NNE of Calama, Chile",4.5,2026-11-22 21:47:32,123.268,312
-"54 km NW of Toyah, Texas",2.8,2026-11-22 16:00:29,7.0227,121
-"54 km W of Madang, Papua New Guinea",4.9,2026-11-20 05:17:45,97.583,370
-"55 km NE of Valmy, Nevada",2.9,2026-11-26 22:40:25,16.661,129
-"55 km S of Kūh Sefīd, Iran",4.6,2026-11-22 15:05:46,10.0,326
-"55 km S of Whites City, New Mexico",2.5,2026-11-22 21:26:23,8.0481,96
-"55 km SSE of Atka, Alaska",2.7,2026-11-24 01:20:16,10.0,112
-"55 km SSW of Sand Point, Alaska",2.7,2026-11-24 11:53:45,29.5,112
-"55 km W of Petrolia, CA",2.98,2026-11-22 19:50:28,20.2000007629395,137
-"56 km NW of Dutch Harbor, Alaska",2.8,2026-11-24 21:36:42,11.313,121
-"57 km ENE of Whittier, Alaska",2.5,2026-11-25 04:06:46,13.9,96
-"57 km ESE of Dabajuro, Venezuela",4.4,2026-11-22 07:12:49,10.0,298
-"57 km N of Pucallpa, Peru",4.3,2026-11-22 05:09:56,150.169,284
-"57 km SSW of Wakefield, New Zealand",4.3,2026-11-29 04:59:50,83.63,284
-"57 km W of Petrolia, CA",3.37,2026-11-24 04:51:40,22.1900005340576,175
-"58 km W of Hawaiian Ocean View, Hawaii",2.68,2026-11-27 14:19:21,6.45,110
-"58 km WNW of Akhiok, Alaska",2.6,2026-11-23 09:26:04,15.5,104
-"59 km N of Isabela, Puerto Rico",3.13,2026-11-26 15:26:02,20.67,151
-"59 km NE of Lae, Papua New Guinea",4.6,2026-11-29 08:38:17,74.947,326
-"59 km SSW of Cantwell, Alaska",3.5,2026-11-20 18:45:11,81.6,188
-"59 km SSW of Nikolski, Alaska",2.7,2026-11-24 11:57:28,30.6,112
-"6 km NNW of Delta, B.C., MX",2.5,2026-11-21 12:41:20,11.39,97
-"6 km NW of Pinnacles, CA",2.58,2026-11-27 23:49:54,5.30000019073486,102
-"6 km NW of Pinnacles, CA",2.52,2026-11-20 10:49:42,4.59000015258789,99
-"6 km NW of Pinnacles, CA",2.55,2026-11-20 08:14:45,6.40000009536743,100
-"6 km NW of Pinnacles, CA",2.54,2026-11-20 07:58:37,4.96999979019165,99
-"6 km NW of Pinnacles, CA",3.38,2026-11-20 07:14:25,7.0,187
-"6 km NW of Tsunagi, Japan",4.4,2026-11-22 17:46:11,10.0,298
-"6 km SW of Manhattan Beach, CA",3.77,2026-11-28 19:03:29,13.74,309
-"6 km W of Hermosa Beach, CA",3.2,2026-11-23 05:17:41,13.12,498
-"6 km WNW of Houston, Alaska",3.1,2026-11-29 12:12:56,14.3,148
-"6 km WSW of Hermosa Beach, CA",2.97,2026-11-29 17:19:48,11.66,136
-"6 km WSW of Hermosa Beach, CA",3.33,2026-11-29 05:07:20,12.5,230
-"6 km WSW of Hermosa Beach, CA",2.78,2026-11-28 21:16:29,11.83,156
-"6 km WSW of Hermosa Beach, CA",3.7,2026-11-28 18:30:45,13.26,434
-"6 km WSW of Manhattan Beach, CA",3.5,2026-11-28 23:42:26,12.1,188
-"60 km S of Ivanof Bay, Alaska",2.7,2026-11-25 16:27:37,24.5,112
-"60 km S of San Pedro de Atacama, Chile",4.2,2026-11-28 15:16:59,10.0,271
-"60 km WNW of Abepura, Indonesia",4.6,2026-11-21 23:16:05,31.078,326
-"60 km WNW of Akhiok, Alaska",2.6,2026-11-23 09:15:19,15.5,104
-"61 km NNW of Yelizovo, Russia",4.5,2026-11-29 17:04:37,188.452,312
-"61 km SSW of Kaktovik, Alaska",3.3,2026-11-26 21:43:20,15.1,168
-"62 km NNW of Yelizovo, Russia",6.7,2026-11-28 13:15:07,191.0,691
-"62 km W of Tyonek, Alaska",2.6,2026-11-25 01:59:37,116.2,104
-"63 km E of Chignik, Alaska",3.0,2026-11-24 04:28:26,54.7,138
-"63 km ENE of Punta Cana, Dominican Republic",3.21,2026-11-26 21:33:42,21.12,159
-"63 km N of Charlotte Amalie, U.S. Virgin Islands",3.4,2026-11-25 16:20:46,23.89,178
-"63 km NNW of Port-Vila, Vanuatu",4.9,2026-11-21 07:20:43,37.969,369
-"63 km S of Whites City, New Mexico",2.5,2026-11-29 16:00:13,7.011,96
-"63 km SSW of Nikolski, Alaska",2.6,2026-11-24 04:23:02,24.8,104
-"63 km SSW of Nikolski, Alaska",4.4,2026-11-23 20:34:51,0.0,298
-"64 km SSE of Kaş, Turkey",4.1,2026-11-26 23:31:07,31.156,259
-"64 km W of San Juan, Peru",4.5,2026-11-24 22:36:30,10.0,312
-"65 km ENE of Ouzinkie, Alaska",3.1,2026-11-23 08:17:45,26.7,148
-"65 km NNE of Punta Cana, Dominican Republic",3.24,2026-11-29 03:22:42,47.11,162
-"65 km SSE of Adak, Alaska",2.8,2026-11-24 13:38:44,24.7,121
-"65 km W of Ollagüe, Chile",4.2,2026-11-20 22:32:13,114.345,271
-"66 km S of Ugashik, Alaska",3.0,2026-11-21 07:48:46,107.3,138
-"67 km N of Tierras Nuevas Poniente, Puerto Rico",3.18,2026-11-25 15:47:47,20.34,156
-"67 km NNE of Luwuk, Indonesia",5.0,2026-11-25 12:08:12,106.384,385
-"67 km WNW of Mangan, India",5.3,2026-11-24 01:32:42,10.0,455
-"68 km SE of Adak, Alaska",2.6,2026-11-24 12:57:46,31.4,104
-"68 km SSE of Tateyama, Japan",4.6,2026-11-21 17:30:44,65.465,326
-"69 km ESE of Denali National Park, Alaska",2.5,2026-11-24 22:58:16,124.7,96
-"69 km N of Tierras Nuevas Poniente, Puerto Rico",3.16,2026-11-28 00:06:03,23.38,154
-"69 km SE of Pope-Vannoy Landing, Alaska",2.6,2026-11-23 00:15:38,96.0,104
-"69 km SSW of Shihezi, China",4.3,2026-11-25 01:19:56,10.0,284
-"7 km ENE of Carhuamayo, Peru",6.7,2026-11-21 00:09:21,125.0,775
-"7 km NW of Pinnacles, CA",2.66,2026-11-25 23:22:08,6.1399998664856,109
-"7 km NW of Pinnacles, CA",2.99,2026-11-24 02:54:59,7.17999982833862,138
-"7 km NW of Pinnacles, CA",2.6,2026-11-20 07:57:06,5.1100001335144,104
-"7 km SSW of Elmendorf Air Force Base, Alaska",2.7,2026-11-23 09:06:18,14.8,114
-"7 km SW of Fox River, Alaska",3.3,2026-11-24 21:35:51,39.8,169
-"7 km WSW of Hermosa Beach, CA",2.51,2026-11-28 23:29:42,11.39,103
-"7 km WSW of Hermosa Beach, CA",2.6,2026-11-28 23:15:58,13.02,113
-"7 km WSW of Hermosa Beach, CA",2.54,2026-11-28 19:27:26,12.42,107
-"7 km WSW of Hermosa Beach, CA",2.63,2026-11-28 17:33:20,14.4,144
-"7 km WSW of Manhattan Beach, CA",3.97,2026-11-28 22:08:11,12.59,242
-"7 km WSW of Manhattan Beach, CA",4.5,2026-11-28 19:41:21,12.75,872
-"70 km N of San Juan, Puerto Rico",2.91,2026-11-25 05:40:48,18.26,130
-"70 km SSE of Kokhanok, Alaska",2.9,2026-11-20 10:57:55,128.7,129
-"70 km SSW of Nikolski, Alaska",2.5,2026-11-24 04:26:30,35.0,96
-"70 km WSW of Modisi, Indonesia",4.5,2026-11-29 15:19:02,168.059,312
-"71 km N of Tierras Nuevas Poniente, Puerto Rico",2.81,2026-11-24 04:08:57,29.43,121
-"71 km S of Ivanof Bay, Alaska",2.5,2026-11-22 21:21:57,12.0,96
-"71 km W of Vallenar, Chile",4.8,2026-11-24 13:22:38,33.412,354
-"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.88,2026-11-26 18:04:47,23.0,232
-"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.1,2026-11-25 18:22:45,27.74,148
-"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.73,2026-11-24 14:11:54,25.0,214
-"73 km NNW of Phôngsali, Laos",5.1,2026-11-28 01:17:42,10.0,401
-"73 km NNW of San Antonio, Puerto Rico",3.52,2026-11-27 12:07:32,9.0,191
-"73 km SE of Hicks Bay, New Zealand",4.4,2026-11-29 00:13:32,10.0,298
-"73 km WNW of Aleneva, Alaska",3.0,2026-11-22 00:20:10,76.7,138
-"74 km NNE of Suárez, Puerto Rico",3.05,2026-11-29 14:15:01,26.0,143
-"74 km SE of False Pass, Alaska",2.8,2026-11-24 07:44:14,28.0,121
-"74 km SSE of Ugashik, Alaska",2.9,2026-11-21 05:30:19,81.6,129
-"74 km SSW of Nanwalek, Alaska",2.6,2026-11-27 13:29:14,49.2,104
-"74 km WNW of Petersville, Alaska",2.6,2026-11-28 22:59:22,0.6,104
-"75 km SSE of King Cove, Alaska",2.7,2026-11-24 08:49:59,12.9,112
-"76 km E of Adak, Alaska",3.8,2026-11-20 11:01:12,66.248,222
-"76 km NNE of Suárez, Puerto Rico",3.17,2026-11-29 12:37:26,6.73,155
-"76 km SE of Chignik, Alaska",2.8,2026-11-25 14:04:08,20.8,121
-"76 km SE of Unalaska, Alaska",2.9,2026-11-25 06:08:36,20.2,129
-"78 km SSW of Lakatoro, Vanuatu",5.1,2026-11-29 04:14:10,10.0,400
-"8 km NNE of Walker, CA",2.98,2026-11-26 01:12:19,5.17999982833862,137
-"8 km NW of Pinnacles, CA",2.59,2026-11-20 08:25:28,6.13000011444092,103
-"8 km NW of Pinnacles, CA",2.53,2026-11-20 06:57:14,5.92000007629395,99
-"8 km W of Orocovis, Puerto Rico",2.7,2026-11-21 06:23:13,88.68,112
-"8 km WSW of Hermosa Beach, CA",2.97,2026-11-28 18:32:29,12.96,145
-"8 km WSW of Hermosa Beach, CA",2.69,2026-11-28 18:31:33,15.96,111
-"8 km WSW of Manhattan Beach, CA",3.93,2026-11-28 22:27:56,11.39,238
-"8 km WSW of Manhattan Beach, CA",2.53,2026-11-28 20:06:41,11.34,117
-"8 km WSW of Manhattan Beach, CA",3.42,2026-11-28 19:43:04,11.68,235
-"8 km WSW of Manhattan Beach, CA",2.72,2026-11-28 18:29:30,10.56,117
-"80 km ENE of Ouzinkie, Alaska",2.5,2026-11-26 01:12:27,20.4,96
-"80 km S of Kaktovik, Alaska",2.6,2026-11-29 04:14:37,2.1,104
-"81 km S of Adak, Alaska",2.7,2026-11-24 02:04:15,2.7,112
-"82 km N of Culebra, Puerto Rico",3.07,2026-11-22 12:06:47,16.6,145
-"83 km ESE of Hengchun, Taiwan",5.3,2026-11-25 08:47:16,10.0,432
-"83 km SSE of Atka, Alaska",2.7,2026-11-25 10:37:37,10.0,112
-"83 km SW of Nikolski, Alaska",2.9,2026-11-25 18:54:32,12.0,129
-"84 km SW of Nikolski, Alaska",2.6,2026-11-24 10:33:08,11.7,104
-"84 km SW of Nikolski, Alaska",2.8,2026-11-24 08:27:24,14.0,121
-"84 km WNW of El Aguilar, Argentina",4.9,2026-11-21 19:03:03,203.882,369
-"85 km W of Akhiok, Alaska",2.7,2026-11-22 23:24:16,26.9,112
-"86 km SSE of Akutan, Alaska",2.6,2026-11-28 21:15:53,14.5,104
-"86 km SW of Nikolski, Alaska",2.9,2026-11-24 07:20:38,13.3,129
-"87 km SE of Akutan, Alaska",2.8,2026-11-25 01:20:13,22.0,121
-"87 km SW of Nikolski, Alaska",2.9,2026-11-24 07:30:06,16.9,129
-"88 km SSE of Sand Point, Alaska",2.8,2026-11-24 17:42:22,0.6,121
-"88 km SSE of Sand Point, Alaska",3.4,2026-11-24 10:55:36,1.0,178
-"88 km SW of Nikolski, Alaska",3.0,2026-11-24 13:53:26,13.1,138
-"89 km SSE of Sola, Vanuatu",5.0,2026-11-27 02:13:21,8.982,385
-"89 km SW of Adak, Alaska",2.9,2026-11-24 13:38:36,32.7,129
-"89 km W of Salamatof, Alaska",2.5,2026-11-24 04:45:37,201.0,96
-"89 km WNW of Aleneva, Alaska",2.5,2026-11-22 04:33:59,97.0,96
-"9 km N of Carhuamayo, Peru",5.4,2026-11-22 21:35:31,117.396,456
-"9 km NNW of La Tronosa, Panama",4.5,2026-11-24 01:55:57,15.655,312
-"9 km NW of Pinnacles, CA",2.91,2026-11-23 10:01:06,7.30000019073486,131
-"9 km NW of Pinnacles, CA",2.8,2026-11-22 23:30:56,5.98000001907349,121
-"9 km NW of Pinnacles, CA",2.55,2026-11-20 07:46:27,6.84999990463257,101
-"9 km NW of Pinnacles, CA",2.64,2026-11-20 07:19:46,5.21999979019165,107
-"9 km NW of Pinnacles, CA",3.11,2026-11-20 05:53:23,7.21000003814697,151
-"9 km SE of Portage Creek, Alaska",2.5,2026-11-24 08:14:30,1.1,96
-"9 km SE of San Pedro, CA",3.31,2026-11-21 14:09:32,11.59,336
-"90 km SE of False Pass, Alaska",3.0,2026-11-26 00:37:31,22.891,138
-"91 km ESE of Adak, Alaska",2.6,2026-11-25 15:28:46,220.9,104
-"91 km N of Charlotte Amalie, U.S. Virgin Islands",3.42,2026-11-20 16:52:47,13.44,180
-"92 km SW of Adak, Alaska",3.4,2026-11-25 16:23:53,35.0,178
-"92 km SW of Nikolski, Alaska",3.3,2026-11-24 15:36:51,17.55,168
-"93 km SE of Chignik, Alaska",2.7,2026-11-23 07:20:56,0.1,112
-"93 km W of San Antonio de los Cobres, Argentina",5.2,2026-11-28 02:25:05,174.617,416
-"93 km WSW of Puerto Madero, Mexico",5.2,2026-11-24 11:51:44,35.0,416
-"94 km NNE of Ruteng, Indonesia",4.3,2026-11-26 13:51:23,10.0,284
-"94 km SSE of Sand Point, Alaska",3.0,2026-11-25 17:58:07,13.6,138
-"94 km W of Illapel, Chile",4.7,2026-11-20 14:16:15,10.0,340
-"95 km SSE of Sarangani, Philippines",4.5,2026-11-26 16:18:00,173.297,312
-"96 km SSW of Unalaska, Alaska",2.9,2026-11-25 18:19:43,27.5,129
-"96 km SW of Adak, Alaska",2.5,2026-11-25 16:51:06,20.7,96
-"96 km SW of Adak, Alaska",2.6,2026-11-25 16:44:27,28.5,104
-"96 km WSW of Karluk, Alaska",2.7,2026-11-23 06:32:26,54.9,112
-"97 km SSE of Nikolski, Alaska",2.9,2026-11-24 06:06:16,23.1,129
-"97 km SW of Puerto Madero, Mexico",4.6,2026-11-26 03:30:28,10.0,326
-"98 km NE of Miches, Dominican Republic",3.0,2026-11-25 02:23:36,10.0,138
-"99 km S of Acajutla, El Salvador",4.4,2026-11-26 12:24:49,50.689,298
-"99 km S of Sand Point, Alaska",2.7,2026-11-24 02:09:45,16.4,112
-"99 km SSW of Sand Point, Alaska",3.3,2026-11-23 12:39:53,10.346,168
-Balleny Islands region,5.9,2026-11-25 01:38:45,10.0,536
-"Bonin Islands, Japan region",4.5,2026-11-28 19:25:35,10.0,312
-"Bonin Islands, Japan region",5.1,2026-11-26 19:33:08,84.59,400
-Carlsberg Ridge,4.4,2026-11-26 06:19:59,10.0,298
-Carlsberg Ridge,5.4,2026-11-20 08:44:11,10.0,449
-Carlsberg Ridge,4.7,2026-11-20 08:42:54,10.0,340
-Fiji region,4.1,2026-11-27 10:03:08,554.031,259
-Fiji region,4.3,2026-11-23 09:11:26,391.093,284
-Fiji region,4.4,2026-11-20 10:52:55,622.356,298
-"Izu Islands, Japan region",4.5,2026-11-27 21:47:28,10.0,312
-"Izu Islands, Japan region",4.2,2026-11-25 09:54:30,432.459,271
-"Kepulauan Babar, Indonesia",4.5,2026-11-23 06:47:36,117.725,312
-Mariana Islands region,4.4,2026-11-21 06:51:11,35.0,298
-Mauritius - Reunion region,6.4,2026-11-24 11:06:14,10.0,630
-"Off the coast of Aisen, Chile",5.0,2026-11-27 04:44:36,10.0,385
-"Rat Islands, Aleutian Islands, Alaska",3.6,2026-11-29 01:42:38,42.9,199
-"Rat Islands, Aleutian Islands, Alaska",2.7,2026-11-24 12:38:50,46.4,112
-Revilla Gigedo Islands region,5.7,2026-11-26 15:26:44,10.0,500
-Revilla Gigedo Islands region,4.2,2026-11-25 10:01:08,10.0,271
-Reykjanes Ridge,4.9,2026-11-21 02:24:37,10.0,369
-Reykjanes Ridge,4.9,2026-11-21 01:26:19,10.0,369
-Reykjanes Ridge,4.4,2026-11-20 22:31:20,10.0,298
-Reykjanes Ridge,4.4,2026-11-20 22:30:46,10.0,298
-Reykjanes Ridge,4.4,2026-11-20 20:29:51,10.0,298
-South Sandwich Islands region,4.7,2026-11-23 15:10:57,103.295,340
-Vanuatu region,4.5,2026-11-23 09:35:10,651.657,312
-Vanuatu region,4.9,2026-11-23 03:07:52,595.973,369
-Vanuatu region,6.5,2026-11-23 02:40:58,598.0,650
-"Volcano Islands, Japan region",4.4,2026-11-28 00:20:19,295.053,298
-central Mid-Atlantic Ridge,5.3,2026-11-29 07:34:59,10.0,432
-south of the Fiji Islands,4.2,2026-11-24 13:49:05,518.612,271
-south of the Fiji Islands,4.5,2026-11-22 20:59:41,381.828,312
-south of the Fiji Islands,4.6,2026-11-22 18:03:24,533.96,326
-south of the Fiji Islands,4.9,2026-11-22 10:46:04,62.143,369
-south of the Fiji Islands,4.3,2026-11-21 23:09:46,542.33,284
-southeast of the Loyalty Islands,4.7,2026-11-20 10:48:44,10.0,340
-southeast of the Loyalty Islands,5.0,2026-11-20 10:30:01,10.0,385
-west of Macquarie Island,5.5,2026-11-23 08:01:26,10.0,465
-western Indian-Antarctic Ridge,4.4,2026-11-26 06:17:19,10.0,298
+"0 km SSE of Honmachi, Japan",4.4,2026-12-03 04:01:48,10.0,298
+"10 km ENE of Skwentna, Alaska",2.9,2026-12-01 05:25:20,79.0,129
+"10 km WNW of Salamatof, Alaska",2.7,2026-12-03 01:03:53,74.1,112
+"10 km WSW of Manhattan Beach, CA",2.83,2026-12-05 16:50:58,10.69,148
+"101 km N of Baukau, Timor Leste",4.5,2026-12-06 07:15:49,13.904,312
+"103 km NNE of Tatsugō, Japan",4.6,2026-12-05 20:28:38,74.381,326
+"103 km SE of Akutan, Alaska",3.0,2026-12-02 20:19:30,5.9,138
+"104 km N of Yakutat, Alaska",2.5,2026-12-02 00:44:31,11.0,96
+"105 km E of Nikolski, Alaska",2.6,2026-12-03 16:40:49,32.8,104
+"106 km SSE of Sand Point, Alaska",2.8,2026-12-02 15:33:41,14.0,121
+"107 km SSE of False Pass, Alaska",2.6,2026-12-04 12:37:37,4.9,104
+"108 km NNE of Bangkalan, Indonesia",5.6,2026-12-06 06:03:19,588.668,482
+"109 km E of Chignik, Alaska",2.8,2026-12-03 07:27:35,9.8,121
+"109 km SE of Ugashik, Alaska",2.6,2026-12-03 15:37:57,26.5,104
+"11 km N of Eureka Roadhouse, Alaska",2.7,2026-12-06 00:12:47,26.7,112
+"111 km ESE of Akutan, Alaska",3.1,2026-12-02 22:08:37,15.8,148
+"113 km ESE of Akutan, Alaska",2.5,2026-12-04 14:52:04,23.5,96
+"113 km WNW of Lata, Solomon Islands",5.3,2026-12-04 12:47:24,10.0,432
+"114 km ESE of Akutan, Alaska",3.9,2026-12-03 20:08:24,13.3,234
+"114 km ESE of Akutan, Alaska",2.9,2026-12-02 23:40:31,27.9,129
+"114 km SSE of Sand Point, Alaska",2.8,2026-12-03 04:20:11,30.3,121
+"116 km SSW of Adak, Alaska",4.2,2026-12-04 12:25:36,5.6,271
+"12 km ESE of Chenega, Alaska",2.7,2026-12-01 16:46:31,21.0,112
+"12 km NNW of Wai‘ōhinu, Hawaii",2.99,2026-12-05 03:02:51,0.810000002384186,141
+"12 km SW of Jal, New Mexico",2.8,2026-12-01 12:11:40,7.3175,121
+"12 km WSW of Avenal, CA",2.52,2026-12-02 00:20:18,11.8400001525879,98
+"120 km ENE of Hihifo, Tonga",4.8,2026-12-04 02:44:21,10.0,354
+"121 km ESE of Pangai, Tonga",4.9,2026-11-30 23:29:37,10.0,369
+"121 km S of Unalaska, Alaska",5.4,2026-12-04 03:23:21,17.493,449
+"121 km SSW of Adak, Alaska",3.1,2026-12-04 09:42:01,9.8,148
+"121 km SSW of False Pass, Alaska",2.9,2026-12-03 17:43:00,18.2,129
+"122 km SSE of Old Harbor, Alaska",3.1,2026-12-04 08:23:32,6.7,148
+"122 km SSW of False Pass, Alaska",3.1,2026-12-03 18:54:20,14.2,148
+"123 km S of Unalaska, Alaska",3.8,2026-12-04 04:04:13,10.9,222
+"125 km S of Unalaska, Alaska",3.5,2026-12-06 05:08:48,13.714,188
+"125 km SSW of False Pass, Alaska",2.8,2026-12-03 19:31:40,20.0,121
+"126 km S of Unalaska, Alaska",3.9,2026-12-05 01:51:26,22.1,234
+"128 km S of Unalaska, Alaska",3.4,2026-12-04 05:54:59,0.0,178
+"129 km S of Unalaska, Alaska",2.6,2026-12-04 04:44:56,1.9,104
+"129 km SE of Nikolski, Alaska",2.8,2026-12-04 10:03:25,6.0,121
+"13 km ESE of Bagadó, Colombia",4.6,2026-12-01 15:27:16,111.631,326
+"13 km NNE of Susitna North, Alaska",2.6,2026-12-05 20:15:14,0.0,104
+"13 km SSE of Pearsall, Texas",2.5,2026-12-02 16:25:26,9.6046,96
+"13 km W of Stanton, Texas",3.1,2026-12-06 00:08:57,8.7646,149
+"13 km WSW of San Rafael del Yuma, Dominican Republic",3.77,2026-11-30 21:52:40,142.0,219
+"13 km WSW of Yablochnyy, Russia",4.4,2026-12-05 21:55:57,10.0,298
+"130 km S of Unalaska, Alaska",4.0,2026-12-04 03:40:52,5.6,246
+"131 km S of Severo-Kuril’sk, Russia",4.5,2026-12-05 07:12:36,35.0,312
+"131 km S of Unalaska, Alaska",3.6,2026-12-04 04:29:56,7.0,199
+"131 km S of Unalaska, Alaska",3.1,2026-12-04 03:29:57,20.0,148
+"132 km SE of Kuril’sk, Russia",4.4,2026-12-04 18:07:30,35.0,298
+"133 km S of Unalaska, Alaska",3.0,2026-12-04 04:57:53,7.6,138
+"133 km S of Unalaska, Alaska",2.7,2026-12-04 03:59:58,15.7,112
+"134 km S of Unalaska, Alaska",2.5,2026-12-04 10:24:55,11.3,96
+"136 km S of Unalaska, Alaska",2.5,2026-12-04 14:23:25,8.8,96
+"137 km S of Unalaska, Alaska",2.8,2026-12-04 03:32:49,7.8,121
+"138 km S of Unalaska, Alaska",2.7,2026-12-04 03:33:22,7.2,112
+"138 km S of Unalaska, Alaska",3.4,2026-12-03 06:34:29,1.7,178
+"139 km S of Unalaska, Alaska",2.5,2026-12-04 16:37:30,5.7,96
+"139 km S of Unalaska, Alaska",2.6,2026-12-04 05:06:21,24.1,104
+"139 km S of Unalaska, Alaska",2.7,2026-12-04 03:34:04,4.6,112
+"14 km E of Naalehu, Hawaii",2.72,2026-12-02 12:04:27,36.86,114
+"14 km SE of Perryville, Alaska",2.5,2026-12-01 09:48:08,95.6,96
+"14 km SE of Susitna North, Alaska",2.6,2026-12-01 11:04:32,38.6,104
+"140 km S of Unalaska, Alaska",2.6,2026-12-04 16:06:24,1.1,104
+"140 km S of Unalaska, Alaska",2.7,2026-12-04 09:33:09,7.5,112
+"140 km S of Unalaska, Alaska",3.0,2026-12-04 07:14:36,14.9,138
+"140 km S of Unalaska, Alaska",2.8,2026-12-04 05:56:17,4.3,121
+"140 km S of Unalaska, Alaska",2.8,2026-12-04 03:03:03,5.2,121
+"141 km S of Unalaska, Alaska",2.6,2026-12-04 11:53:08,3.0,104
+"141 km S of Unalaska, Alaska",2.6,2026-12-04 05:34:24,3.0,104
+"141 km S of Unalaska, Alaska",2.9,2026-12-04 04:51:22,5.9,129
+"141 km S of Unalaska, Alaska",2.7,2026-12-04 03:58:59,20.0,112
+"141 km WSW of Adak, Alaska",2.6,2026-12-02 16:12:20,29.5,104
+"142 km S of Unalaska, Alaska",2.5,2026-12-04 15:51:07,1.0,96
+"142 km SSE of Nikolski, Alaska",3.0,2026-12-05 18:33:20,20.0,138
+"143 km S of Unalaska, Alaska",2.6,2026-12-04 10:09:06,1.9,104
+"143 km S of Unalaska, Alaska",2.7,2026-12-04 05:01:16,2.6,112
+"143 km S of Unalaska, Alaska",3.0,2026-12-04 03:29:10,1.9,138
+"144 km S of Unalaska, Alaska",2.9,2026-12-04 05:54:35,22.6,129
+"144 km S of Unalaska, Alaska",2.6,2026-12-04 05:39:34,2.8,104
+"146 km S of Unalaska, Alaska",2.5,2026-12-04 15:57:23,6.8,96
+"147 km S of Unalaska, Alaska",2.6,2026-12-04 12:10:51,2.0,104
+"147 km WSW of Puerto Madero, Mexico",4.8,2026-12-03 09:41:12,10.0,354
+"148 km SW of Nikolski, Alaska",3.2,2026-12-03 06:54:37,49.0,158
+"149 km S of Unalaska, Alaska",2.6,2026-12-04 15:47:37,2.6,104
+"15 km E of Halibut Cove, Alaska",2.6,2026-12-04 05:37:58,38.3,104
+"15 km N of Hamilton City, CA",3.53,2026-12-04 15:37:29,24.89,228
+"15 km S of Ponce, Puerto Rico",2.68,2026-12-04 14:01:13,11.14,111
+"150 km E of Kuril’sk, Russia",4.6,2026-12-02 02:58:31,79.83,326
+"156 km S of Severo-Kuril’sk, Russia",4.8,2026-12-02 04:10:47,40.353,354
+"157 km SSE of Nikolski, Alaska",2.6,2026-12-04 16:55:26,10.0,104
+"16 km SW of Susitna, Alaska",2.9,2026-12-05 01:08:47,59.1,129
+"161 km SSE of Nikolski, Alaska",3.1,2026-12-04 15:36:42,25.5,148
+"164 km WSW of Adak, Alaska",3.2,2026-12-01 13:38:24,25.282,158
+"166 km SSW of ‘Ohonua, Tonga",5.1,2026-12-02 19:05:44,35.0,400
+"17 km SSE of Ackerly, Texas",2.8,2026-12-01 08:23:07,6.1768,121
+"17 km SSE of Ackerly, Texas",3.2,2026-12-01 07:04:52,5.7861,159
+"17 km SSE of Ackerly, Texas",3.3,2026-12-01 07:02:55,6.0303,168
+"17 km WNW of Teshio, Japan",4.1,2026-12-02 10:55:10,293.008,259
+"171 km NW of Tobelo, Indonesia",5.2,2026-12-02 15:59:37,35.0,416
+"179 km WSW of Gorontalo, Indonesia",4.8,2026-12-01 12:11:37,186.324,354
+"18 km S of Nixon, Texas",3.2,2026-12-01 16:38:30,7.0143,158
+"18 km SE of Silver Springs, Nevada",3.48,2026-12-01 10:50:38,4.0,186
+"180 km N of Hicks Bay, New Zealand",4.8,2026-12-01 21:55:24,10.0,354
+"184 km ESE of Labasa, Fiji",4.1,2026-12-05 16:49:03,572.232,259
+"187 km NNW of Hihifo, Tonga",4.5,2026-12-01 18:02:50,9.548,312
+"19 km SE of Silver Springs, Nevada",3.04,2026-12-01 10:50:16,6.1218,142
+"19 km W of Ashkāsham, Afghanistan",4.3,2026-12-05 18:39:44,161.632,284
+"19 km WSW of Salamatof, Alaska",2.7,2026-12-04 01:25:51,74.1,112
+"192 km NW of Tobelo, Indonesia",5.4,2026-12-02 20:07:10,10.0,449
+"196 km NW of Oula Xiuma, China",4.2,2026-12-03 16:37:03,10.0,271
+"2 km ENE of The Geysers, CA",2.7,2026-12-01 08:30:14,1.25999999046326,113
+"20 km NNW of Kumköy, Turkey",4.1,2026-12-04 00:57:12,137.205,259
+"20 km WNW of Tyrma, Russia",4.7,2026-12-02 00:24:39,11.538,340
+"21 km ENE of La Playa, Mexico",4.2,2026-12-06 08:42:28,10.0,311
+"21 km ESE of Tosya, Turkey",5.4,2026-12-03 12:01:41,10.0,455
+"21 km NNE of Miches, Dominican Republic",3.67,2026-12-04 08:10:12,39.0,207
+"21 km NNW of Maliana, Timor Leste",4.8,2026-12-01 07:20:46,10.0,355
+"21 km W of Pariaman, Indonesia",5.0,2026-12-02 13:17:48,111.281,386
+"21 km WSW of Denali Park, Alaska",3.2,2026-12-01 15:27:37,111.6,158
+"219 km WSW of Adak, Alaska",3.0,2026-12-03 04:42:15,57.1,138
+"22 km NNE of Vieques, Puerto Rico",2.99,2026-12-04 22:42:04,79.36,138
+"22 km S of Hihifo, Tonga",4.7,2026-12-02 01:06:23,108.158,340
+"22 km SW of Jal, New Mexico",2.8,2026-12-04 00:39:23,7.5354,121
+"22 km SW of Jal, New Mexico",3.0,2026-12-03 22:07:57,7.2278,138
+"22 km SW of Jal, New Mexico",2.7,2026-12-03 20:56:54,7.2791,112
+"22 km WSW of Patterson, CA",2.54,2026-12-03 16:15:57,-0.400000005960464,100
+"224 km SE of Chiniak, Alaska",3.3,2026-12-02 13:23:39,5.0,168
+"225 km E of Kuril’sk, Russia",5.1,2026-12-02 10:01:41,35.0,400
+"23 km ESE of Eagle Village, Alaska",2.6,2026-11-30 22:32:44,10.009,104
+"23 km NNE of Carrizales, Puerto Rico",2.97,2026-12-03 15:25:07,68.75,136
+"23 km SW of Oranjestad, Bonaire, Saint Eustatius and Saba",4.3,2026-12-03 02:41:23,145.644,285
+"23 km W of Palora, Ecuador",4.5,2026-12-05 09:12:04,151.378,312
+"230 km ESE of Attu Station, Alaska",3.7,2026-12-04 13:38:12,35.0,211
+"231 km SE of Chiniak, Alaska",3.3,2026-12-04 14:20:08,10.0,168
+"232 km E of Lospalos, Timor Leste",4.7,2026-12-05 03:36:38,10.0,340
+"234 km W of Adak, Alaska",2.9,2026-12-03 20:41:34,1.8,129
+"234 km WSW of Adak, Alaska",3.4,2026-12-05 08:09:07,8.494,178
+"234 km WSW of Adak, Alaska",3.5,2026-12-05 06:39:21,9.538,188
+"234 km WSW of Adak, Alaska",3.5,2026-12-04 04:30:09,0.8,188
+"234 km WSW of Adak, Alaska",3.1,2026-12-03 19:28:27,2.0,148
+"234 km WSW of Adak, Alaska",2.9,2026-12-03 07:06:19,13.9,129
+"235 km W of Adak, Alaska",4.1,2026-12-02 22:13:08,11.136,259
+"235 km WSW of Adak, Alaska",2.8,2026-12-05 08:44:35,9.767,121
+"235 km WSW of Adak, Alaska",2.8,2026-12-05 06:59:51,10.169,121
+"235 km WSW of Adak, Alaska",3.3,2026-12-05 00:12:26,3.474,168
+"235 km WSW of Adak, Alaska",3.0,2026-12-03 20:16:49,15.9,138
+"235 km WSW of Adak, Alaska",2.9,2026-12-03 15:06:44,10.0,129
+"235 km WSW of Adak, Alaska",3.0,2026-12-03 06:53:25,4.0,138
+"235 km WSW of Adak, Alaska",3.0,2026-12-02 22:37:08,7.2,138
+"235 km WSW of Adak, Alaska",3.6,2026-12-02 22:11:12,6.7,199
+"236 km WSW of Adak, Alaska",3.8,2026-12-05 23:24:27,4.6,222
+"236 km WSW of Adak, Alaska",3.7,2026-12-05 12:35:12,1.1,211
+"236 km WSW of Adak, Alaska",3.7,2026-12-03 05:17:47,4.3,211
+"236 km WSW of Adak, Alaska",3.0,2026-12-02 22:07:06,10.0,138
+"236 km WSW of Adak, Alaska",3.2,2026-12-02 22:04:54,10.0,158
+"237 km SSE of Sarangani, Philippines",4.8,2026-12-05 13:06:22,10.0,354
+"237 km WSW of Adak, Alaska",3.5,2026-12-04 04:37:13,1.0,188
+"237 km WSW of Adak, Alaska",3.1,2026-12-02 22:16:38,7.8,148
+"237 km WSW of Adak, Alaska",4.9,2026-12-02 21:47:41,9.366,369
+"238 km SE of Chiniak, Alaska",3.6,2026-12-01 09:42:30,10.0,199
+"240 km WSW of Adak, Alaska",4.1,2026-12-05 07:57:10,10.693,259
+"241 km WSW of Adak, Alaska",3.0,2026-12-03 07:03:55,20.0,138
+"249 km ESE of Tadine, New Caledonia",5.2,2026-12-06 12:47:38,10.0,416
+"249 km SE of Chiniak, Alaska",3.2,2026-12-05 04:07:52,5.0,158
+"25 km E of Unalaska, Alaska",3.3,2026-12-01 20:38:23,9.3,168
+"25 km W of Puerto Madero, Mexico",4.4,2026-12-03 01:02:28,69.317,298
+"250 km NE of Lospalos, Timor Leste",4.2,2026-12-01 22:56:49,280.37,271
+"252 km ESE of Attu Station, Alaska",4.3,2026-12-04 00:03:51,10.0,284
+"259 km ESE of Attu Station, Alaska",2.9,2026-12-04 16:39:13,10.0,129
+"259 km ESE of Attu Station, Alaska",4.1,2026-11-30 23:49:39,5.9,259
+"26 km ESE of Kasilof, Alaska",2.6,2026-12-04 21:49:22,56.5,104
+"26 km N of Atka, Alaska",3.3,2026-12-02 03:18:57,195.0,168
+"26 km N of Shungnak, Alaska",2.5,2026-12-02 00:23:25,5.0,96
+"26 km NW of Ocotillo, CA",2.71,2026-12-04 05:49:04,11.46,113
+"26 km NW of Ocotillo, CA",2.72,2026-12-01 23:59:37,11.02,114
+"26 km NW of Ocotillo, CA",3.64,2026-12-01 22:52:56,11.53,210
+"260 km WSW of Adak, Alaska",3.2,2026-12-03 14:05:08,10.0,158
+"261 km ESE of Attu Station, Alaska",4.0,2026-12-02 16:12:54,11.4,246
+"261 km ESE of Attu Station, Alaska",4.1,2026-12-01 13:19:29,5.0,259
+"262 km ESE of Attu Station, Alaska",4.0,2026-12-01 05:46:06,2.3,246
+"262 km SW of Adak, Alaska",3.3,2026-12-03 04:11:06,5.0,168
+"262 km WSW of Adak, Alaska",5.7,2026-12-03 10:59:48,17.966,500
+"263 km ESE of Attu Station, Alaska",3.9,2026-12-03 18:10:11,8.1,234
+"263 km WSW of Adak, Alaska",3.1,2026-12-03 20:11:05,15.4,148
+"263 km WSW of Adak, Alaska",3.2,2026-12-02 08:46:07,4.5,158
+"264 km ESE of Attu Station, Alaska",3.7,2026-12-02 14:43:35,0.8,211
+"264 km ESE of Attu Station, Alaska",3.6,2026-12-02 14:35:28,16.7,199
+"264 km WSW of Adak, Alaska",2.9,2026-12-03 22:45:06,25.101,129
+"264 km WSW of Adak, Alaska",3.0,2026-12-03 12:25:36,10.8,138
+"264 km WSW of Adak, Alaska",4.5,2026-12-02 06:43:58,10.0,312
+"264 km WSW of Adak, Alaska",5.1,2026-12-02 06:28:36,10.0,400
+"265 km ESE of Attu Station, Alaska",3.9,2026-12-01 05:54:56,5.0,234
+"265 km WSW of Adak, Alaska",4.1,2026-12-03 11:46:48,2.4,259
+"266 km ESE of Attu Station, Alaska",4.3,2026-12-02 02:13:25,7.507,284
+"266 km WSW of Adak, Alaska",3.7,2026-12-03 11:17:40,16.0,211
+"267 km ESE of Attu Station, Alaska",3.8,2026-12-05 12:59:53,1.7,222
+"267 km ESE of Attu Station, Alaska",4.0,2026-12-03 23:07:27,10.0,246
+"267 km ESE of Attu Station, Alaska",3.8,2026-12-02 07:53:34,5.1,222
+"267 km WSW of Adak, Alaska",4.2,2026-12-04 01:11:29,5.0,271
+"267 km WSW of Adak, Alaska",3.4,2026-12-03 12:47:18,18.7,178
+"268 km ESE of Attu Station, Alaska",4.4,2026-11-30 23:39:56,33.741,298
+"269 km ESE of Attu Station, Alaska",3.2,2026-12-02 15:38:56,18.0,158
+"269 km ESE of Attu Station, Alaska",4.2,2026-12-01 23:19:28,10.0,271
+"269 km ESE of Attu Station, Alaska",3.9,2026-12-01 14:44:28,5.0,234
+"27 km NW of Albardón, Argentina",4.5,2026-12-01 08:03:53,101.714,312
+"27 km NW of Ocotillo, CA",3.37,2026-12-03 20:56:42,10.54,177
+"27 km NW of Ocotillo, CA",2.81,2026-12-03 20:44:02,10.04,121
+"27 km NW of Ocotillo, CA",2.62,2026-12-03 20:35:00,11.19,106
+"27 km NW of Ocotillo, CA",3.77,2026-12-03 20:22:24,10.83,241
+"270 km ESE of Attu Station, Alaska",3.6,2026-12-04 13:13:26,10.0,199
+"271 km ESE of Attu Station, Alaska",3.6,2026-12-03 05:54:33,4.7,199
+"271 km ESE of Attu Station, Alaska",3.5,2026-12-03 00:15:57,8.426,188
+"272 km WSW of Adak, Alaska",3.0,2026-12-05 13:56:46,64.021,138
+"273 km ESE of Attu Station, Alaska",3.5,2026-12-02 16:00:40,5.0,188
+"273 km ESE of Attu Station, Alaska",4.0,2026-12-01 04:54:46,5.5,246
+"273 km SE of Attu Station, Alaska",3.8,2026-11-30 20:45:51,3.1,222
+"274 km ESE of Attu Station, Alaska",4.2,2026-12-05 08:06:14,10.0,271
+"274 km ESE of Attu Station, Alaska",3.4,2026-11-30 20:35:21,1.6,178
+"275 km ESE of Attu Station, Alaska",4.9,2026-12-03 21:37:55,10.0,369
+"275 km ESE of Attu Station, Alaska",3.7,2026-12-01 14:53:02,5.8,211
+"275 km ESE of Attu Station, Alaska",4.2,2026-11-30 23:55:40,35.0,271
+"276 km ESE of Attu Station, Alaska",3.6,2026-12-02 20:02:35,5.0,199
+"276 km ESE of Attu Station, Alaska",4.0,2026-12-02 10:33:00,10.0,246
+"276 km ESE of Attu Station, Alaska",4.3,2026-12-01 05:32:17,10.0,284
+"277 km ESE of Attu Station, Alaska",3.4,2026-12-03 05:03:41,5.0,178
+"277 km ESE of Attu Station, Alaska",4.4,2026-12-02 17:29:09,0.4,298
+"277 km ESE of Attu Station, Alaska",3.3,2026-12-02 14:22:34,2.3,168
+"277 km ESE of Attu Station, Alaska",3.9,2026-12-01 18:11:04,23.7,234
+"278 km ESE of Attu Station, Alaska",3.7,2026-12-04 10:38:05,11.2,211
+"278 km ESE of Attu Station, Alaska",3.2,2026-12-03 13:49:09,10.0,158
+"278 km ESE of Attu Station, Alaska",3.6,2026-11-30 22:09:07,4.7,199
+"278 km SE of Chignik, Alaska",2.7,2026-12-03 14:01:26,10.0,112
+"279 km ESE of Attu Station, Alaska",3.6,2026-12-04 10:20:57,8.3,199
+"28 km S of Pandeglang, Indonesia",4.5,2026-12-04 21:37:50,67.338,312
+"28 km WSW of Nanwalek, Alaska",3.3,2026-12-05 13:38:41,62.4,168
+"280 km ESE of Attu Station, Alaska",3.3,2026-12-03 15:51:34,10.0,168
+"280 km ESE of Attu Station, Alaska",3.3,2026-12-03 08:02:25,2.7,168
+"280 km ESE of Attu Station, Alaska",4.3,2026-12-01 11:48:51,10.0,284
+"281 km ESE of Attu Station, Alaska",4.1,2026-12-05 14:37:55,10.0,259
+"281 km ESE of Attu Station, Alaska",4.2,2026-12-05 01:38:24,7.2,271
+"281 km ESE of Attu Station, Alaska",3.8,2026-12-01 15:54:21,10.0,222
+"281 km ESE of Attu Station, Alaska",3.9,2026-12-01 15:50:07,5.6,234
+"281 km ESE of Attu Station, Alaska",4.3,2026-12-01 01:35:17,3.2,284
+"282 km ESE of Attu Station, Alaska",3.2,2026-12-02 21:02:59,10.0,158
+"282 km ESE of Attu Station, Alaska",3.9,2026-12-01 22:50:03,10.0,234
+"282 km ESE of Attu Station, Alaska",3.7,2026-12-01 09:05:39,4.0,211
+"283 km ESE of Attu Station, Alaska",3.6,2026-12-02 18:07:37,0.8,199
+"283 km ESE of Attu Station, Alaska",3.7,2026-12-02 06:54:52,5.9,211
+"284 km ESE of Attu Station, Alaska",3.9,2026-12-02 14:13:28,0.3,234
+"284 km ESE of Attu Station, Alaska",4.2,2026-12-02 08:04:47,10.0,271
+"284 km ESE of Attu Station, Alaska",3.7,2026-12-01 22:25:16,10.0,211
+"285 km ESE of Attu Station, Alaska",4.1,2026-12-06 05:33:15,10.0,259
+"285 km ESE of Attu Station, Alaska",3.5,2026-12-02 18:27:04,1.2,188
+"285 km ESE of Attu Station, Alaska",3.4,2026-12-02 15:56:03,6.3,178
+"285 km ESE of Attu Station, Alaska",3.5,2026-12-02 15:36:35,9.1,188
+"285 km ESE of Attu Station, Alaska",3.6,2026-12-02 08:18:48,9.2,199
+"285 km ESE of Attu Station, Alaska",4.5,2026-12-02 02:15:29,35.0,312
+"285 km ESE of Attu Station, Alaska",3.4,2026-11-30 21:58:07,6.7,178
+"285 km WNW of Bandon, Oregon",3.9,2026-12-01 09:07:15,10.0,234
+"286 km ESE of Attu Station, Alaska",3.8,2026-12-02 20:01:26,12.6,222
+"286 km ESE of Attu Station, Alaska",4.0,2026-12-01 17:47:06,17.2,246
+"286 km ESE of Attu Station, Alaska",4.0,2026-12-01 01:43:55,14.4,246
+"286 km W of Adak, Alaska",2.7,2026-12-02 23:05:20,18.8,112
+"287 km ESE of Attu Station, Alaska",3.2,2026-12-03 00:39:06,5.0,158
+"287 km ESE of Attu Station, Alaska",3.3,2026-12-02 06:42:57,3.9,168
+"287 km ESE of Attu Station, Alaska",3.9,2026-12-01 00:42:38,3.6,234
+"288 km ESE of Attu Station, Alaska",3.7,2026-12-03 19:34:05,1.2,211
+"288 km ESE of Attu Station, Alaska",3.7,2026-12-03 09:49:12,5.9,211
+"288 km ESE of Attu Station, Alaska",3.7,2026-12-01 12:17:17,9.5,211
+"288 km ESE of Attu Station, Alaska",3.5,2026-12-01 00:25:27,3.0,188
+"289 km ESE of Attu Station, Alaska",3.9,2026-12-04 11:14:53,6.2,234
+"29 km S of Circle, Alaska",4.2,2026-12-06 01:48:32,5.0,271
+"29 km WSW of Stella, Puerto Rico",3.07,2026-12-05 22:45:33,9.63,145
+"290 km ESE of Attu Station, Alaska",3.2,2026-12-03 06:34:28,6.0,158
+"290 km ESE of Attu Station, Alaska",3.5,2026-12-02 16:36:15,6.6,188
+"290 km ESE of Attu Station, Alaska",3.3,2026-12-02 15:37:17,2.7,168
+"290 km ESE of Attu Station, Alaska",3.6,2026-12-02 07:47:46,8.0,199
+"291 km ESE of Attu Station, Alaska",3.2,2026-12-03 11:58:58,6.2,158
+"291 km ESE of Attu Station, Alaska",3.1,2026-12-02 13:05:47,1.3,148
+"292 km ESE of Attu Station, Alaska",3.6,2026-12-03 13:18:40,10.0,199
+"292 km ESE of Attu Station, Alaska",3.8,2026-12-02 00:26:00,10.0,222
+"292 km ESE of Attu Station, Alaska",4.0,2026-12-01 02:08:53,10.9,246
+"292 km ESE of Attu Station, Alaska",3.5,2026-11-30 23:52:39,12.8,188
+"293 km ESE of Attu Station, Alaska",3.4,2026-12-02 09:13:03,4.0,178
+"293 km ESE of Attu Station, Alaska",3.3,2026-12-02 04:56:05,6.8,168
+"293 km SW of Gizo, Solomon Islands",4.6,2026-12-06 09:12:24,10.0,326
+"294 km ESE of Attu Station, Alaska",4.3,2026-12-04 04:45:31,2.0,284
+"294 km ESE of Attu Station, Alaska",3.1,2026-12-03 12:07:50,19.5,148
+"294 km ESE of Attu Station, Alaska",3.3,2026-12-03 01:31:21,23.9,168
+"294 km ESE of Attu Station, Alaska",3.5,2026-12-02 19:57:32,2.5,188
+"294 km ESE of Attu Station, Alaska",3.2,2026-12-02 02:32:48,10.429,158
+"294 km ESE of Attu Station, Alaska",4.2,2026-12-01 12:40:08,10.0,271
+"295 km ESE of Attu Station, Alaska",3.5,2026-12-04 04:03:24,10.2,188
+"295 km ESE of Attu Station, Alaska",3.3,2026-11-30 20:54:33,7.6,168
+"297 km ESE of Attu Station, Alaska",3.6,2026-12-02 09:04:55,9.1,199
+"297 km ESE of Attu Station, Alaska",3.5,2026-12-01 02:38:08,13.6,188
+"297 km ESE of Attu Station, Alaska",3.8,2026-12-01 01:12:39,5.861,222
+"297 km ESE of Attu Station, Alaska",3.6,2026-11-30 23:53:41,12.7,199
+"298 km ESE of Attu Station, Alaska",3.8,2026-12-04 11:22:50,4.9,222
+"298 km ESE of Attu Station, Alaska",3.3,2026-12-03 01:39:48,2.9,168
+"298 km ESE of Attu Station, Alaska",3.5,2026-12-02 05:15:22,4.0,188
+"298 km ESE of Attu Station, Alaska",3.5,2026-11-30 21:46:29,10.601,188
+"299 km ESE of Attu Station, Alaska",3.5,2026-12-03 07:38:57,18.0,188
+"299 km ESE of Attu Station, Alaska",3.3,2026-12-02 02:54:45,12.566,168
+"299 km ESE of Attu Station, Alaska",3.8,2026-12-01 03:01:26,10.176,222
+"3 km NW of Little America, Wyoming",3.24,2026-12-02 09:07:17,-2.29,162
+"3 km SE of Aromas, CA",2.73,2026-12-04 19:29:29,6.3899998664856,124
+"30 km ESE of Serdar, Turkmenistan",4.3,2026-12-01 03:34:15,10.0,284
+"30 km NW of San Antonio, Puerto Rico",3.01,2026-12-02 08:37:27,7.09,139
+"30 km NW of San Antonio, Puerto Rico",2.83,2026-12-02 07:15:54,11.16,123
+"30 km S of Mulatupo, Panama",5.0,2026-12-02 17:45:12,10.0,386
+"31 km N of Paxson, Alaska",2.6,2026-12-04 23:58:18,0.6,104
+"31 km NE of Codrington, Antigua and Barbuda",4.4,2026-12-01 10:32:11,28.524,298
+"31 km SSE of Perryville, Alaska",3.2,2026-12-06 03:28:49,48.4,158
+"32 km NNE of Akutan, Alaska",2.8,2026-12-04 01:47:24,100.034,121
+"32 km NNE of Four Mile Road, Alaska",2.5,2026-12-04 03:57:10,1.2,96
+"32 km S of Circle, Alaska",2.9,2026-12-06 06:46:22,0.0,129
+"33 km SSE of Denali National Park, Alaska",2.7,2026-12-02 19:07:30,0.6,112
+"33 km WSW of Nanwalek, Alaska",5.2,2026-12-02 02:57:25,69.7,870
+"34 km NE of Girdwood, Alaska",2.9,2026-12-06 02:14:36,8.0,129
+"34 km S of Circle, Alaska",2.6,2026-12-06 02:28:07,0.2,104
+"35 km W of Adak, Alaska",3.2,2026-12-04 13:46:03,5.0,158
+"36 km N of Cruz Bay, U.S. Virgin Islands",3.18,2026-12-05 05:38:07,49.33,156
+"36 km SSW of Covenant Life, Alaska",3.8,2026-12-04 23:50:49,5.0,225
+"36 km W of Adak, Alaska",2.5,2026-12-04 14:51:23,5.0,96
+"36 km W of Adak, Alaska",2.5,2026-12-04 06:02:58,1.2,96
+"36 km W of Adak, Alaska",2.5,2026-12-04 04:58:34,2.0,96
+"37 km W of Adak, Alaska",2.5,2026-12-04 15:35:40,5.0,96
+"37 km W of Adak, Alaska",3.2,2026-12-04 14:49:20,5.0,158
+"37 km W of Adak, Alaska",2.6,2026-12-04 14:06:50,5.0,104
+"37 km WSW of Monument, New Mexico",3.1,2026-12-05 21:24:34,4.65,148
+"38 km SW of Ludlow, CA",2.6,2026-12-03 05:13:46,1.92,104
+"38 km W of Adak, Alaska",3.8,2026-12-05 03:04:09,2.9,222
+"38 km W of Adak, Alaska",2.8,2026-12-04 16:21:26,5.0,121
+"39 km W of Mentone, Texas",2.6,2026-12-06 13:49:25,10.0,104
+"4 km ENE of Villa Comaltitlán, Mexico",4.4,2026-12-04 01:35:54,114.984,298
+"4 km SSE of Pāhala, Hawaii",2.59,2026-12-04 23:44:57,31.0200004577637,103
+"40 km SSE of San Mateo del Mar, Mexico",4.7,2026-12-05 10:40:51,50.215,340
+"40 km SSE of Severo-Kuril’sk, Russia",5.2,2026-12-02 11:07:30,72.111,416
+"40 km SSW of Covenant Life, Alaska",3.2,2026-12-04 23:10:55,5.0,158
+"40 km WNW of Kirakira, Solomon Islands",4.6,2026-12-02 03:18:47,71.25,326
+"43 km SE of Yilan, Taiwan",4.4,2026-12-02 04:32:18,10.0,298
+"43 km W of Cantwell, Alaska",2.6,2026-12-06 01:22:33,108.2,104
+"43 km W of Petrolia, CA",3.29,2026-12-03 14:57:34,16.1000003814697,167
+"44 km N of Karluk, Alaska",2.7,2026-12-02 18:51:50,80.3,112
+"44 km W of Ollagüe, Chile",4.2,2026-12-01 02:42:02,125.537,271
+"45 km ESE of Īlām, Iran",4.9,2026-12-01 09:56:27,10.0,370
+"45 km W of Anchor Point, Alaska",2.6,2026-12-01 02:55:39,86.4,104
+"47 km W of Petrolia, CA",3.47,2026-12-03 15:22:19,10.75,185
+"48 km NNE of Eimeo, Australia",4.9,2026-12-03 02:21:26,10.0,381
+"48 km SSW of Nanwalek, Alaska",2.5,2026-12-03 19:28:56,56.2,96
+"51 km E of Ugashik, Alaska",2.5,2026-12-06 05:09:12,127.3,96
+"51 km E of Yakutat, Alaska",2.6,2026-12-02 05:18:36,0.9,104
+"51 km NW of Isangel, Vanuatu",4.6,2026-12-02 07:01:52,157.128,326
+"52 km ENE of Pedro Bay, Alaska",2.7,2026-12-05 19:43:00,127.4,112
+"52 km NNE of Calama, Chile",4.2,2026-12-05 21:24:57,130.245,271
+"52 km NNW of Pante Makasar, Timor Leste",4.6,2026-12-06 13:50:44,126.504,326
+"54 km S of Adak, Alaska",4.1,2026-12-01 18:45:48,38.456,259
+"54 km SSE of Denali National Park, Alaska",2.7,2026-12-06 10:55:01,134.1,112
+"54 km WNW of Anchor Point, Alaska",2.7,2026-12-05 21:24:17,96.4,112
+"55 km NNE of Tocopilla, Chile",4.6,2026-12-05 12:46:55,69.558,326
+"55 km SE of Unalaska, Alaska",2.8,2026-12-02 01:34:46,35.0,121
+"55 km W of Nikolski, Alaska",2.8,2026-12-02 18:04:02,11.1,121
+"56 km SW of Cordova, Alaska",3.1,2026-12-03 12:54:12,27.1,148
+"57 km SSW of Skwentna, Alaska",2.7,2026-12-02 14:39:38,106.0,112
+"58 km N of Charlotte Amalie, U.S. Virgin Islands",3.21,2026-12-03 07:44:00,23.77,159
+"58 km NE of Camiña, Chile",4.6,2026-12-01 01:31:58,128.8,326
+"58 km WSW of Nikolski, Alaska",2.5,2026-12-02 18:04:23,17.8,96
+"59 km E of Sand Point, Alaska",2.9,2026-12-03 07:22:58,1.1,129
+"59 km N of Tierras Nuevas Poniente, Puerto Rico",3.15,2026-12-04 06:28:41,23.51,153
+"6 km E of Calumet, Oklahoma",2.58,2026-12-05 00:27:16,6.41,102
+"6 km S of Lampitak, Philippines",4.2,2026-12-04 18:54:13,273.878,271
+"61 km SSW of Nikolski, Alaska",2.7,2026-12-04 10:15:28,23.7,112
+"62 km NNE of Punta Cana, Dominican Republic",3.33,2026-12-05 11:54:39,64.52,171
+"63 km E of Pedro Bay, Alaska",3.2,2026-12-02 12:21:27,106.6,158
+"64 km ESE of Pope-Vannoy Landing, Alaska",3.0,2026-12-05 21:20:51,105.6,138
+"64 km N of Chickaloon, Alaska",4.6,2026-12-02 15:46:03,51.7,469
+"64 km NNW of Ende, Indonesia",5.3,2026-12-03 11:32:08,10.0,432
+"65 km SSE of Adak, Alaska",2.7,2026-12-03 23:53:48,18.7,112
+"66 km S of Perryville, Alaska",2.8,2026-12-03 03:37:33,22.9,121
+"67 km NE of Cruz Bay, U.S. Virgin Islands",2.81,2026-12-01 17:15:14,36.17,121
+"67 km SE of Adak, Alaska",2.6,2026-12-03 19:13:41,33.4,104
+"68 km SSE of Adak, Alaska",2.5,2026-12-03 23:57:42,3.3,96
+"69 km ENE of Atka, Alaska",2.5,2026-12-03 02:44:51,9.058,96
+"69 km ENE of Atka, Alaska",2.7,2026-12-02 10:36:49,7.7,112
+"69 km SSW of Adak, Alaska",2.5,2026-12-03 21:15:39,42.4,96
+"7 km ESE of Mazo Cruz, Peru",4.4,2026-12-04 06:34:55,209.674,298
+"7 km WNW of Tonosí, Panama",5.0,2026-12-03 17:42:52,10.0,393
+"7 km WSW of Manhattan Beach, CA",2.56,2026-12-03 20:24:28,11.34,124
+"7 km WSW of Manhattan Beach, CA",4.01,2026-12-03 20:05:50,12.7,657
+"70 km E of Atka, Alaska",2.8,2026-12-02 07:52:45,1.9,121
+"70 km E of Port Alsworth, Alaska",2.5,2026-12-01 12:07:12,138.9,96
+"70 km ENE of Atka, Alaska",2.8,2026-12-02 09:48:27,4.6,121
+"70 km SW of Adak, Alaska",2.9,2026-12-02 14:22:42,34.3,129
+"71 km N of Isangel, Vanuatu",5.3,2026-12-02 06:02:43,243.217,432
+"72 km ENE of Atka, Alaska",3.2,2026-12-02 09:45:47,2.6,158
+"72 km ENE of Atka, Alaska",3.0,2026-12-02 09:42:13,7.8,138
+"72 km WSW of Buala, Solomon Islands",4.7,2026-12-03 19:25:14,95.74,340
+"73 km N of Cruz Bay, U.S. Virgin Islands",3.34,2026-12-06 06:57:33,34.85,172
+"73 km S of Shikotan, Russia",4.5,2026-12-01 12:52:48,46.902,312
+"73 km SSW of Atka, Alaska",3.5,2026-12-04 14:22:12,16.461,188
+"74 km E of Atka, Alaska",3.1,2026-12-02 14:30:51,0.7,148
+"75 km SE of Iwaki, Japan",4.4,2026-12-02 10:30:25,35.0,298
+"75 km SW of Unalaska, Alaska",2.8,2026-12-03 18:16:19,4.4,121
+"76 km N of Tierras Nuevas Poniente, Puerto Rico",3.11,2026-12-01 05:06:49,24.81,149
+"76 km SE of Akutan, Alaska",2.5,2026-12-04 10:45:17,25.3,96
+"77 km ESE of Pangai, Tonga",4.9,2026-12-05 04:15:42,10.0,369
+"77 km SSW of Severo-Kuril’sk, Russia",4.5,2026-12-05 02:36:30,80.49,312
+"79 km SE of Cantwell, Alaska",2.8,2026-12-06 03:06:25,65.2,121
+"79 km SSE of King Cove, Alaska",2.7,2026-12-03 00:18:08,10.0,112
+"8 km E of Pāhala, Hawaii",2.58,2026-12-05 14:20:59,35.7400016784668,102
+"8 km NNW of Akhiok, Alaska",2.6,2026-12-04 03:16:56,1.0,104
+"80 km S of Port Graham, Alaska",2.5,2026-12-04 08:06:23,35.9,96
+"82 km NW of Ternate, Indonesia",4.5,2026-12-02 10:33:22,91.54,312
+"83 km SSE of Mil’kovo, Russia",4.5,2026-12-05 15:45:13,132.254,312
+"88 km NW of Campo Verde, Peru",4.7,2026-12-05 21:55:39,10.0,340
+"88 km SE of Adak, Alaska",3.0,2026-12-02 07:42:47,28.6,138
+"88 km SSW of False Pass, Alaska",2.6,2026-12-03 07:46:55,64.2,104
+"89 km SSE of King Cove, Alaska",2.8,2026-12-03 10:50:41,6.7,121
+"89 km SSE of Sand Point, Alaska",3.1,2026-12-03 04:20:36,0.0,148
+"9 km ENE of Guaymate, Dominican Republic",4.22,2026-12-01 17:58:43,124.0,274
+"9 km NW of Pinnacles, CA",2.52,2026-12-03 19:36:53,6.26999998092651,98
+"9 km NW of Point MacKenzie, Alaska",4.8,2026-12-02 05:09:15,38.1,834
+"9 km W of Anchor Point, Alaska",3.2,2026-12-05 01:01:05,73.6,158
+"9 km WSW of Manhattan Beach, CA",3.27,2026-12-05 15:16:19,10.34,308
+"90 km NW of Yakutat, Alaska",2.6,2026-12-03 00:43:08,1.6,104
+"90 km SE of King Cove, Alaska",3.0,2026-12-01 23:49:48,10.0,138
+"91 km NW of Elfin Cove, Alaska",2.9,2026-12-01 02:30:33,10.0,129
+"91 km SW of Atka, Alaska",3.7,2026-12-03 00:11:04,33.207,211
+"92 km NNW of Hirara, Japan",4.3,2026-12-05 01:55:25,121.594,284
+"92 km SE of King Cove, Alaska",2.8,2026-12-02 07:13:55,12.9,121
+"92 km SSE of Sand Point, Alaska",2.9,2026-12-03 05:40:46,5.5,129
+"92 km SW of Modisi, Indonesia",4.5,2026-12-05 22:23:46,123.138,312
+"92 km WSW of Sarupathar, India",4.1,2026-12-05 22:55:10,95.917,259
+"95 km SSE of Sand Point, Alaska",3.1,2026-12-03 03:47:52,24.5,148
+"95 km SSW of Urakawa, Japan",4.4,2026-12-03 07:37:43,10.0,298
+"96 km SE of Ozernovskiy, Russia",4.9,2026-12-05 13:55:59,56.238,369
+"96 km SSE of Sand Point, Alaska",3.3,2026-12-02 02:17:11,35.0,168
+"97 km S of Nikolski, Alaska",2.7,2026-12-04 14:50:35,3.7,112
+"97 km SE of Akutan, Alaska",3.1,2026-12-04 11:22:47,12.0,148
+"97 km SSE of King Cove, Alaska",2.7,2026-12-01 07:19:26,9.5,112
+"99 km E of Chignik, Alaska",2.6,2026-12-04 04:15:37,14.3,104
+D'Entrecasteaux Islands region,5.6,2026-12-06 12:21:33,10.0,482
+D'Entrecasteaux Islands region,4.9,2026-12-06 12:17:48,10.0,369
+D'Entrecasteaux Islands region,4.8,2026-12-06 11:40:27,10.0,354
+Fiji region,4.8,2026-12-06 10:00:06,587.511,354
+Fiji region,6.4,2026-12-04 22:15:57,571.0,630
+Fiji region,4.3,2026-12-03 23:28:10,413.685,284
+Kermadec Islands region,4.3,2026-12-01 02:38:58,245.745,284
+Mariana Islands region,4.9,2026-12-03 08:54:42,63.345,369
+Prince Edward Islands region,5.0,2026-12-04 18:30:30,10.0,385
+"Rat Islands, Aleutian Islands, Alaska",3.8,2026-12-05 18:23:39,59.1,222
+"Rat Islands, Aleutian Islands, Alaska",3.4,2026-12-04 07:26:39,9.3,178
+"Rat Islands, Aleutian Islands, Alaska",3.4,2026-12-04 00:36:14,10.0,178
+"Rat Islands, Aleutian Islands, Alaska",3.3,2026-12-03 22:27:33,10.0,168
+"Rat Islands, Aleutian Islands, Alaska",3.5,2026-12-03 19:12:44,22.6,188
+"Rat Islands, Aleutian Islands, Alaska",4.4,2026-12-03 15:47:19,10.0,298
+"Rat Islands, Aleutian Islands, Alaska",3.4,2026-12-03 15:13:37,10.0,178
+"Rat Islands, Aleutian Islands, Alaska",3.3,2026-12-03 14:39:41,10.0,168
+"Rat Islands, Aleutian Islands, Alaska",3.2,2026-12-03 13:41:33,10.0,158
+"Rat Islands, Aleutian Islands, Alaska",2.7,2026-12-03 04:45:31,15.5,112
+"Rat Islands, Aleutian Islands, Alaska",3.0,2026-12-03 00:29:30,10.0,138
+"Rat Islands, Aleutian Islands, Alaska",3.4,2026-12-02 17:03:35,3.4,178
+"Rat Islands, Aleutian Islands, Alaska",3.0,2026-12-02 14:52:43,5.6,138
+"Rat Islands, Aleutian Islands, Alaska",3.1,2026-12-02 13:55:48,9.8,148
+"Rat Islands, Aleutian Islands, Alaska",2.9,2026-12-02 12:09:47,3.9,129
+"Rat Islands, Aleutian Islands, Alaska",3.4,2026-12-02 09:44:41,7.1,178
+"Rat Islands, Aleutian Islands, Alaska",3.1,2026-12-02 06:03:45,5.5,148
+"Rat Islands, Aleutian Islands, Alaska",3.4,2026-12-02 04:32:20,8.3,178
+"Rat Islands, Aleutian Islands, Alaska",3.3,2026-12-02 04:28:29,6.1,168
+"Rat Islands, Aleutian Islands, Alaska",3.2,2026-12-02 04:06:51,7.287,158
+"Rat Islands, Aleutian Islands, Alaska",3.1,2026-12-02 02:47:46,2.408,148
+"Rat Islands, Aleutian Islands, Alaska",3.4,2026-12-02 02:15:02,7.5,178
+"Rat Islands, Aleutian Islands, Alaska",4.8,2026-12-01 15:59:41,9.219,354
+"Rat Islands, Aleutian Islands, Alaska",3.6,2026-12-01 08:26:41,7.9,199
+"Rat Islands, Aleutian Islands, Alaska",3.5,2026-12-01 08:13:44,16.2,188
+"Rat Islands, Aleutian Islands, Alaska",3.9,2026-12-01 03:02:45,9.939,234
+"Rat Islands, Aleutian Islands, Alaska",3.6,2026-11-30 21:28:00,8.0,199
+"Rat Islands, Aleutian Islands, Alaska",3.6,2026-11-30 20:33:16,13.5,199
+South Sandwich Islands region,4.7,2026-12-05 09:17:40,116.002,340
+South Sandwich Islands region,4.9,2026-12-04 09:18:08,10.0,369
+South Sandwich Islands region,5.0,2026-11-30 21:52:37,122.991,385
+Tonga region,4.9,2026-12-03 16:03:11,10.0,369
+West Chile Rise,5.1,2026-12-02 16:51:04,10.0,400
+West Chile Rise,4.4,2026-12-01 07:45:33,10.0,298
+northern Mid-Atlantic Ridge,4.6,2026-12-03 14:46:23,10.0,326
+northern Mid-Atlantic Ridge,4.7,2026-12-03 14:15:06,10.0,340
+northern Mid-Atlantic Ridge,4.6,2026-12-02 14:13:34,10.0,326
+northern Mid-Atlantic Ridge,4.7,2026-12-01 11:14:09,10.0,340
+south of the Fiji Islands,4.4,2026-12-03 15:53:09,520.496,298
+south of the Fiji Islands,5.0,2026-12-01 09:26:47,576.381,385
+south of the Kermadec Islands,4.8,2026-12-05 19:22:37,10.0,354
+south of the Kermadec Islands,4.5,2026-12-02 23:47:31,105.948,312
+southeast Indian Ridge,4.8,2026-12-03 18:07:37,10.0,354
+southeast of Easter Island,5.6,2026-12-03 02:57:05,10.0,482
+southern East Pacific Rise,6.1,2026-12-05 05:49:35,10.0,572
+southern Mid-Atlantic Ridge,5.1,2026-12-02 18:20:21,10.0,400
+west of Macquarie Island,5.1,2026-12-04 11:07:07,10.0,400
