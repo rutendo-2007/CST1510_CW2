@@ -20,7 +20,15 @@ RENAME = {
     "properties_time": "event_time",
     "properties_sig": "threat_level",
 }
-KEEP = ["target_zone", "threat_mag", "event_time", "depth_km", "threat_level"]
+KEEP = [
+    "target_zone",
+    "threat_mag",
+    "event_time",
+    "depth_km",
+    "threat_level",
+    "latitude",
+    "longitude",
+]
 MUST_HAVE = ["target_zone", "threat_mag"]
 
 RAW_FILE = Path(__file__).parent / "DATA" / "raw.csv"
@@ -55,8 +63,22 @@ def make_table(data, records_key):
     return pd.json_normalize(records, sep="_")
 
 
+def _extract_lon(coords):
+    """GeoJSON coordinates are (longitude, latitude, depth_km); return longitude."""
+    if isinstance(coords, (list, tuple)) and len(coords) >= 2:
+        return coords[0]
+    return None
+
+
+def _extract_lat(coords):
+    """GeoJSON coordinates are (longitude, latitude, depth_km); return latitude."""
+    if isinstance(coords, (list, tuple)) and len(coords) >= 2:
+        return coords[1]
+    return None
+
+
 def _extract_depth_km(coords):
-    """GeoJSON coordinates are [longitude, latitude, depth_km]; return None if incomplete."""
+    """GeoJSON coordinates are (longitude, latitude, depth_km); return depth_km."""
     if isinstance(coords, (list, tuple)) and len(coords) >= 3:
         return coords[2]
     return None
@@ -70,10 +92,14 @@ def tidy_data(df):
     starting_rows = len(df)
     df = df.rename(columns=RENAME)
 
-    # Extract depth safely and format millisecond timestamps as readable strings
+    # Extract coordinates safely and format millisecond timestamps as readable strings
     if "geometry_coordinates" in df.columns:
+        df["longitude"] = df["geometry_coordinates"].apply(_extract_lon)
+        df["latitude"] = df["geometry_coordinates"].apply(_extract_lat)
         df["depth_km"] = df["geometry_coordinates"].apply(_extract_depth_km)
     else:
+        df["longitude"] = None
+        df["latitude"] = None
         df["depth_km"] = None
 
     df["event_time"] = pd.to_datetime(df["event_time"], unit="ms", errors="coerce").dt.strftime(
@@ -84,9 +110,6 @@ def tidy_data(df):
         if col not in df.columns:
             df[col] = None
     df = df[KEEP]
-
-    if "alert_status" in df.columns:
-        df["alert_status"] = df["alert_status"].fillna("unknown")
 
     # Trim extra spaces so zone names group and sort consistently
     df["target_zone"] = df["target_zone"].astype(str).str.strip()

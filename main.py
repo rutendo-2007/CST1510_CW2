@@ -13,11 +13,20 @@ from app_model.db import connect_database
 from app_model.records import get_all_records, search_records
 from app_model.schema import SECURITY_QUESTIONS, create_user_table
 from app_model.session import init_session, log_in, log_out, require_login
-from app_model.users import login_user, register_user, reset_password_with_security
+from app_model.users import (
+    ensure_auth_tables_and_columns,
+    get_locked_users,
+    get_login_history,
+    is_strong_password,
+    login_user,
+    register_user,
+    reset_password_with_security,
+    unlock_user_account,
+)
 
 ADMIN_CODE = "Cybertek"
 
-st.set_page_config(page_title=" Seismic Data App", layout="wide")
+st.set_page_config(page_title="Seismic Data App", layout="wide")
 init_session()
 
 
@@ -84,7 +93,15 @@ def get_user_otp_secret(conn, username):
 
 @st.fragment(run_every=5)
 def show_5s_otp_box(otp_secret):
-    code = pyotp.TOTP(otp_secret).now()
+    try:
+        code = pyotp.TOTP(otp_secret).now()
+    except Exception:
+        st.warning(
+            "This account's saved OTP key isn't a valid base32 secret. "
+            "Register a new account with Enable OTP checked or reset its otp_secret."
+        )
+        return
+
     seconds_left = 5 - (int(time.time()) % 5)
     if seconds_left == 0:
         seconds_left = 5
@@ -118,11 +135,11 @@ def get_password_feedback(pw):
     has_symbol = any(not ch.isalnum() for ch in pw)
     variety = sum([has_upper, has_lower, has_digit, has_symbol])
 
-    if len(pw) < 8 or variety <= 1:
-        return "weak", "Weak :( could almost guess this with your eyes closed."
-    if len(pw) < 10 or variety < 3:
-        return "medium", "Getting stronger :) add more length or mix letters, numbers, and symbols."
-    return "strong", "Strong !! solid mix, even Elon Musk would have a tough time guessing that."
+    if not is_strong_password(pw) or variety <= 1:
+        return "weak", "Weak — needs 8+ chars, upper, lower, number, and symbol."
+    if len(pw) < 10 or variety < 4:
+        return "medium", "Getting stronger — longer length makes it harder to guess."
+    return "strong", "Strong password."
 
 
 def get_threat_level(mag):
@@ -135,7 +152,7 @@ def get_threat_level(mag):
 
 
 def render_region_card(zone, tier, peak_mag, event_count):
-    # distinct visual card colors per threat tier (easy to adjust anytime)
+    # distinct visual card colors per threat tier
     palette = {
         "High": ("#EF4444", "rgba(239, 68, 68, 0.14)", "🔴 HIGH THREAT"),
         "Elevated": ("#F59E0B", "rgba(245, 158, 11, 0.14)", "🟠 ELEVATED THREAT"),
@@ -162,6 +179,23 @@ def render_region_card(zone, tier, peak_mag, event_count):
         """,
         unsafe_allow_html=True,
     )
+
+
+def render_seismic_map(df):
+    lat_col = "latitude" if "latitude" in df.columns else ("lat" if "lat" in df.columns else None)
+    lon_col = "longitude" if "longitude" in df.columns else ("lon" if "lon" in df.columns else None)
+    if not lat_col or not lon_col:
+        return
+
+    map_df = df[[lat_col, lon_col]].copy()
+    map_df.columns = ["lat", "lon"]
+    map_df["lat"] = map_df["lat"].astype(float)
+    map_df["lon"] = map_df["lon"].astype(float)
+    map_df = map_df.dropna(subset=["lat", "lon"])
+
+    if not map_df.empty:
+        st.subheader("Event Map")
+        st.map(map_df)
 
 
 def render_profile_sidebar(conn, username, role):
@@ -266,7 +300,72 @@ def show_records_view(conn):
         zone_tier = get_threat_level(zone_max)
         render_region_card(picked_zone, zone_tier, zone_max, len(zone_df))
 
+    render_seismic_map(df)
     st.dataframe(df, width="stretch")
+    st.download_button(
+        label="Download records as CSV",
+        data=df.to_csv(index=False).encode("utf-8"),
+        file_name="seismic_records.csv",
+        mime="text/csv",
+    )
+
+
+def show_admin_security_panel(conn, role):
+    if role.strip().lower() != "admin":
+        return
+
+    st.markdown("---")
+    st.subheader("Admin Security Monitor")
+
+    locked_rows = get_locked_users(conn)
+    st.caption("Locked accounts and unlock times:")
+    if locked_rows:
+        st.dataframe(
+            [
+                {
+                    "username": r[0],
+                    "first_name": r[1],
+                    "surname": r[2],
+                    "failed_attempts": r[3],
+                    "unlock_time": r[4],
+                }
+                for r in locked_rows
+            ],
+            width="stretch",
+            hide_index=True,
+        )
+        unlock_target = st.selectbox(
+            "Unlock account early",
+            [r[0] for r in locked_rows],
+            key="admin_unlock_select",
+        )
+        if st.button("Unlock user", key="admin_unlock_btn"):
+            unlock_user_account(conn, unlock_target)
+            st.success(f"Unlocked {unlock_target}.")
+            st.rerun()
+    else:
+        st.info("No users are currently locked.")
+
+    st.caption("Recent login history:")
+    history_rows = get_login_history(conn, limit=50)
+    if history_rows:
+        st.dataframe(
+            [
+                {
+                    "id": r[0],
+                    "username": r[1],
+                    "role_attempted": r[2],
+                    "status": r[3],
+                    "details": r[4],
+                    "logged_at": r[5],
+                }
+                for r in history_rows
+            ],
+            width="stretch",
+            hide_index=True,
+        )
+    else:
+        st.info("No login history recorded yet.")
 
 
 def show_feedback_section(conn, username, role):
@@ -316,6 +415,7 @@ def show_feedback_section(conn, username, role):
 
 conn = connect_database()
 create_user_table(conn)
+ensure_auth_tables_and_columns(conn)
 create_feedback_table(conn)
 
 try:
@@ -335,6 +435,7 @@ try:
         st.write("Use the menu on the left: **Data**, **Dashboard** and **Manage**.")
 
         show_records_view(conn)
+        show_admin_security_panel(conn, current_role)
         show_feedback_section(conn, current_user, current_role)
     else:
         login_tab, register_tab, reset_tab = st.tabs(
@@ -365,6 +466,7 @@ try:
                 submitted = st.form_submit_button("Log in")
 
             if submitted:
+                role_attempt = "admin" if login_mode == "Admin" else "user"
                 if login_mode == "Admin" and admin_passcode.strip() != ADMIN_CODE:
                     st.error("Invalid admin passkey.")
                 else:
@@ -373,6 +475,7 @@ try:
                         username,
                         password,
                         otp_code=otp_code.strip() or None,
+                        role_attempted=role_attempt,
                     )
                     if ok:
                         active_role = "admin" if login_mode == "Admin" else "user"
@@ -389,7 +492,7 @@ try:
                 key="reg_username",
             )
             password = st.text_input(
-                "Choose a password (8+ characters)",
+                "Choose a password (8+ chars, upper, lower, number, symbol)",
                 type="password",
                 key="reg_password",
             )
