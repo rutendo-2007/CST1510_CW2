@@ -126,7 +126,7 @@ def get_initials(first_name, surname, fallback_username=""):
 
 
 def get_password_feedback(pw):
-    # live check while typing password on registration
+    """live check while typing password on registration"""
     if not pw:
         return "empty", "Type a password to see its strength."
 
@@ -137,10 +137,10 @@ def get_password_feedback(pw):
     variety = sum([has_upper, has_lower, has_digit, has_symbol])
 
     if not is_strong_password(pw) or variety <= 1:
-        return "weak", "Weak — needs 8+ chars, upper, lower, number, and symbol."
+        return "weak", "Weak :( could guess it with my eyes closed."
     if len(pw) < 10 or variety < 4:
-        return "medium", "Getting stronger — longer length makes it harder to guess."
-    return "strong", "Strong password."
+        return "medium", "Yesss, getting stronger! Needs 8+ chars, upper, lower, number, and symbol."
+    return "strong", "Very strong!! Even Elon Musk couldn't guess that." 
 
 
 def get_threat_level(mag):
