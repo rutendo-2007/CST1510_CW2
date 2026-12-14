@@ -5,6 +5,8 @@ The table is created from raw.csv, so its columns are whatever your data has.
 Each row can be found by its row_id (SQLite's built-in rowid).
 """
 
+import sqlite3
+
 import pandas as pd
 
 TABLE = "records"
@@ -19,20 +21,29 @@ def load_csv(conn, csv_path):
 
 def get_columns(conn):
     """The column names of the records table."""
-    cur = conn.cursor()
-    cur.execute(f"SELECT * FROM {TABLE} LIMIT 0")
-    return [column[0] for column in cur.description]
+    try:
+        cur = conn.cursor()
+        cur.execute(f"SELECT * FROM {TABLE} LIMIT 0")
+        return [column[0] for column in cur.description]
+    except sqlite3.OperationalError:
+        return []
 
 
 def get_all_records(conn):
     """Every row, as a table, with a row_id column at the front."""
-    return pd.read_sql(f"SELECT rowid AS row_id, * FROM {TABLE}", conn)
+    try:
+        return pd.read_sql(f"SELECT rowid AS row_id, * FROM {TABLE}", conn)
+    except (pd.io.sql.DatabaseError, sqlite3.OperationalError):
+        return pd.DataFrame()
 
 
 def count_records(conn):
-    cur = conn.cursor()
-    cur.execute(f"SELECT COUNT(*) FROM {TABLE}")
-    return cur.fetchone()[0]
+    try:
+        cur = conn.cursor()
+        cur.execute(f"SELECT COUNT(*) FROM {TABLE}")
+        return cur.fetchone()[0]
+    except sqlite3.OperationalError:
+        return 0
 
 
 def _check_column(conn, column):

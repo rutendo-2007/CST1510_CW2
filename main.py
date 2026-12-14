@@ -31,7 +31,7 @@ init_session()
 
 
 def create_feedback_table(conn):
-    # create feedback table safely alongside users and records
+    """create feedback table safely alongside users and records"""
     cur = conn.cursor()
     cur.execute("""
         CREATE TABLE IF NOT EXISTS feedback (
@@ -55,6 +55,7 @@ def add_feedback(conn, username, role, message):
 
 
 def get_all_feedback(conn):
+    """Fetches all feedback from users"""
     cur = conn.cursor()
     return cur.execute(
         "SELECT id, username, role, message, created_at FROM feedback ORDER BY id DESC"
@@ -143,7 +144,7 @@ def get_password_feedback(pw):
 
 
 def get_threat_level(mag):
-    # simple tiers so high/elevated quakes stand out
+    """simple tiers so high/elevated quakes stand out"""
     if mag >= 5.5:
         return "High"
     if mag >= 4.0:
@@ -152,7 +153,7 @@ def get_threat_level(mag):
 
 
 def render_region_card(zone, tier, peak_mag, event_count):
-    # distinct visual card colors per threat tier
+    """Renders a card for a seismic region based on its threat level."""
     palette = {
         "High": ("#EF4444", "rgba(239, 68, 68, 0.14)", "🔴 HIGH THREAT"),
         "Elevated": ("#F59E0B", "rgba(245, 158, 11, 0.14)", "🟠 ELEVATED THREAT"),
@@ -199,6 +200,7 @@ def render_seismic_map(df):
 
 
 def render_profile_sidebar(conn, username, role):
+    """Render the sidebar with user profile info and logout button"""
     first_name, surname, _ = get_user_profile(conn, username)
     is_admin = role.strip().lower() == "admin"
 
@@ -311,6 +313,7 @@ def show_records_view(conn):
 
 
 def show_admin_security_panel(conn, role):
+    """Show the admin security panel if the user is an admin"""
     if role.strip().lower() != "admin":
         return
 
