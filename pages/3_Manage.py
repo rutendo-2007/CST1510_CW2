@@ -2,12 +2,21 @@
 pages/3_Manage.py - Week 11: add, edit and delete rows.
 """
 
+from pathlib import Path
 import pandas as pd
 import streamlit as st
 
 from app_model.db import connect_database
-from app_model.records import add_record, delete_record, get_all_records, get_columns, update_record
+from app_model.records import (
+    add_record,
+    delete_record,
+    get_all_records,
+    get_columns,
+    load_csv,
+    update_record,
+)
 from app_model.session import require_login
+from fetch_data import PARAMS, RAW_FILE, URL, get_data, make_table, save_data, tidy_data
 
 st.set_page_config(page_title="Manage", layout="wide")
 require_login()
@@ -15,9 +24,24 @@ require_login()
 st.title("Manage the data")
 conn = connect_database()
 
+if st.button("Refresh Seismic Data"):
+    if not Path(RAW_FILE).exists():
+        raw_json = get_data(URL, PARAMS)
+        if raw_json is not None:
+            cleaned_df = tidy_data(make_table(raw_json, "features"))
+            save_data(cleaned_df, Path(RAW_FILE))
+
+    if Path(RAW_FILE).exists():
+        count = load_csv(conn, Path(RAW_FILE))
+        st.success(f"Loaded {count} records into the database.")
+        st.rerun()
+    else:
+        st.warning("Could not fetch or find DATA/raw.csv to load.")
+
 df = get_all_records(conn)
 if df.empty:
-    st.info("The database is empty. Run `python load_data.py` in the terminal first.")
+    st.info("The database is empty. Run `python load_data.py` locally or click **Refresh Seismic Data** above.")
+    conn.close()
     st.stop()
 
 columns = get_columns(conn)
