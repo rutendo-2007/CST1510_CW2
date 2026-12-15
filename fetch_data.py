@@ -17,13 +17,13 @@ RENAME = {
     "properties_mag": "threat_mag",
     "properties_place": "target_zone",
     "properties_alert": "alert_status",
-    "properties_time": "event_time",
+    "properties_time": "loaded_at_time",
     "properties_sig": "threat_level",
 }
 KEEP = [
     "target_zone",
     "threat_mag",
-    "event_time",
+    "loaded_at_time",
     "depth_km",
     "threat_level",
     "latitude",
@@ -102,7 +102,7 @@ def tidy_data(df):
         df["latitude"] = None
         df["depth_km"] = None
 
-    df["event_time"] = pd.to_datetime(df["event_time"], unit="ms", errors="coerce").dt.strftime(
+    df["loaded_at_time"] = pd.to_datetime(df["loaded_at_time"], unit="ms", errors="coerce").dt.strftime(
         "%Y-%m-%d %H:%M:%S"
     )
 
