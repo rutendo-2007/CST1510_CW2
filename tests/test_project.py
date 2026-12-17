@@ -19,7 +19,7 @@ from app_model.records import (
 from app_model.schema import SECURITY_QUESTIONS, create_user_table
 from app_model.users import ensure_auth_tables_and_columns, login_user, register_user
 
-TEST_PW = "TestPassword2026!"
+TEST_PW = "Password26!"
 
 
 def make_db(tmp_path):
