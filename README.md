@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Live App](https://cst1510cw2-p53jejs2eksysbshzjm2px.streamlit.app/#seismic-data-app) · [Demo Video](https://link-to-video) · [Report a Bug](https://github.com/your-username/your-repo/issues)
+[Live App](https://cst1510cw2-p53jejs2eksysbshzjm2px.streamlit.app/#seismic-data-app) · [Demo Video](VideoDemo1510Final.mp4) · [Report a Bug](https://github.com/your-username/your-repo/issues)
 
 <img src="![alt text](image.png)" alt="Dashboard screenshot" width="800">
 
